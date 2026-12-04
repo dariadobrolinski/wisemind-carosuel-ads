@@ -1,0 +1,43 @@
+{
+ "title": "We keep guessing people liked us less than they did. 5 studies found it",
+ "description": "Ever replay a conversation and decide they probably think you're boring? 🌿 Turns out we're often wrong. In five studies (Boothby et al., 2018), people kept guessing their conversation partner liked them less than they actually did. It held for 5-minute chats between strangers and for first-years living together for about nine months. The researchers' best guess: we're harder on ourselves than the other person is, and too busy in our own heads to notice they're enjoying it. It's mostly students and self-report, so it doesn't mean everyone likes you, just that we usually guess too low. What's the conversation you keep replaying? Tell me in the comments. Relationships and connection are one of DBT's four skill areas, and WiseMind's Interpersonal Effectiveness module covers 9 skills. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #DBT #interpersonaleffectiveness #communication #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 112,
+   "headline": "They probably liked you *more* than you *think.*",
+   "sub": "Even the one you keep replaying."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "5 studies",
+   "num_size": 150,
+   "label": "people *guessed* their partner liked them less than they really did",
+   "detail": "Strangers chatting for 5 minutes. First-years sharing a suite for about nine months. Both guessed too low.",
+   "note": "Boothby et al. (2018). Mostly students, self-reported. Doesn't mean everyone likes you."
+  },
+  {
+   "type": "points",
+   "bg": "ember",
+   "heading": "The researchers' best guess at why",
+   "items": [
+    {
+     "head": "We're hard on ourselves",
+     "body": "More negative thoughts about how we came across (like \"I talked too much\") than about them."
+    },
+    {
+     "head": "We're stuck in our own head",
+     "body": "Busy with how we sound, we miss the signs they're enjoying it."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Talking is a *skill*",
+   "text": "WiseMind's Interpersonal Effectiveness module covers 9 skills for conversations and relationships.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
