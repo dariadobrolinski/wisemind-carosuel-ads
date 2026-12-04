@@ -1,4 +1,4 @@
-# WiseMind TikTok carousel context pack (v0.3, 2026-12-03)
+# WiseMind TikTok carousel context pack (v0.4, 2026-12-03)
 
 Standing instructions for any run (Claude scheduled task, or another model) that writes, renders and posts a WiseMind TikTok carousel.
 Source of truth for facts: `BRAND_STYLE.md` (look), `CURRICULUM.md` (what the app teaches and marketing rules), `APP_LAYOUT.md` (screens). When this pack and those docs disagree on app facts, the docs win. This pack wins on carousel format and style, because Daria set those rules after the docs were written.
@@ -34,7 +34,11 @@ Source of truth for facts: `BRAND_STYLE.md` (look), `CURRICULUM.md` (what the ap
   - split: two stacked blocks (name, small-caps tag, one-line description, example thought in the block color), group vertically centered.
   - venn: two overlapping circles (apricot and lavender, glowing cream overlap) with labels, heading above, 2-3 line description below, group centered.
   - cta: heading with an accent, one line of text, rounded App Store screenshot with soft plum shadow, safety footnote, mark and URL.
-- Add new slide types (comparison, "when to use which" map, myth vs fact, flow) in the same open style. Keep one idea per slide.
+  - stat (added 2026-12-03): one big berry number or figure, a label (accent words with *asterisks*), a detail line, and an optional honest-limit note. Fields: number, label, detail, note, bg, num_size. Use for a study's headline figure.
+  - points (added 2026-12-03): heading plus 2-3 items, each a colored lead-in and one plain line. Fields: heading, items[{head, body}], bg. Use for "what it is / what it isn't", "three findings", myth vs fact.
+  - split also works for myth vs fact (top block = the claim, bottom = what the research found).
+  - See stat-example.json for a tested 4-slide spec (hook, stat, points, cta). Vertical centering of stat and points was measured at about 725-733 (target 720).
+- Add other new slide types (comparison, "when to use which" map, myth vs fact, flow) in the same open style. Keep one idea per slide.
 - Always render, build a contact sheet, and look at it before posting. Check for text overlapping shapes, bad wraps (single-word last lines), and centering.
 
 ## 3. Voice

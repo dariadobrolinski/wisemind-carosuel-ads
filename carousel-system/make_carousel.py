@@ -318,7 +318,51 @@ def slide_cta(s, ctx, i, n):
     return img
 
 
-BUILDERS = {"hook": slide_hook, "split": slide_split, "venn": slide_venn, "cta": slide_cta}
+def slide_stat(s, ctx, i, n):
+    """One big number (or short figure), a label, a detail line and an optional honest-limit note. Open layout, centered."""
+    img = bg_warm(s.get("bg", "blend"), seed=s.get("seed", 41))
+    d = ImageDraw.Draw(img)
+    max_w = W - 2 * MARGIN
+    f_num = lexend(600, s.get("num_size", 250))
+    f_label, f_detail, f_note = lexend(500, 70), lexend(400, 44), lexend(400, 34)
+    num_h = int(s.get("num_size", 250) * 1.12)
+    lab_h = rich_height(d, s["label"], f_label, max_w, 86)
+    det_h = block_height(d, s["detail"], f_detail, max_w, 62) if s.get("detail") else 0
+    note_h = block_height(d, s["note"], f_note, max_w, 48) if s.get("note") else 0
+    total = num_h + 30 + lab_h + (46 + det_h if det_h else 0) + (60 + note_h if note_h else 0)
+    y = (H - total) // 2
+    tw = d.textlength(s["number"], font=f_num)
+    d.text(((W - tw) / 2, y - int(s.get("num_size", 250) * 0.12)), s["number"], font=f_num, fill=BERRY)
+    y += num_h + 30
+    y = rich_block(d, MARGIN, y, s["label"], f_label, CHARCOAL, BERRY, max_w, 86)
+    if det_h:
+        y = text_block(d, MARGIN, y + 46, s["detail"], f_detail, SECONDARY, max_w, 62, "center")
+    if note_h:
+        text_block(d, MARGIN, y + 60, s["note"], f_note, mix(SECONDARY, CREAM_GRAIN, 0.2), max_w, 48, "center")
+    return img
+
+
+def slide_points(s, ctx, i, n):
+    """A heading and 2-3 short points (bold coloured lead-in, one plain line each). Open layout, centered."""
+    img = bg_warm(s.get("bg", "ember"), seed=s.get("seed", 55))
+    d = ImageDraw.Draw(img)
+    max_w = W - 2 * MARGIN
+    f_head, f_lead, f_body = lexend(500, 84), lexend(600, 58), lexend(400, 44)
+    colors = [TERRA, PLUM, SKY]
+    head_h = rich_height(d, s["heading"], f_head, W - 160, 102)
+    items = s["items"]
+    hs = [68 + block_height(d, it["body"], f_body, max_w, 62) for it in items]
+    gap = 70
+    total = head_h + 80 + sum(hs) + gap * (len(items) - 1)
+    y = (H - total) // 2
+    y = rich_block(d, 80, y, s["heading"], f_head, CHARCOAL, BERRY, W - 160, 102) + 80
+    for k, it in enumerate(items):
+        y = text_block(d, MARGIN, y, it["head"], f_lead, colors[k % 3], max_w, 68, "center")
+        y = text_block(d, MARGIN, y, it["body"], f_body, CHARCOAL, max_w, 62, "center") + gap
+    return img
+
+
+BUILDERS = {"hook": slide_hook, "split": slide_split, "venn": slide_venn, "cta": slide_cta, "stat": slide_stat, "points": slide_points}
 
 
 def main():

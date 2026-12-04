@@ -1,0 +1,13 @@
+{
+  "title": "Your mind is somewhere else almost half the day. Where it goes matters",
+  "description": "EXAMPLE ONLY, not posted.",
+  "slides": [
+    {"type":"hook","bg":"ember","head_size":112,"headline":"Right now, your mind is probably *somewhere* *else.*","sub":"And that's completely normal."},
+    {"type":"stat","bg":"blend","number":"46.9%","label":"of waking moments, minds *wandered*","detail":"2,250 adults got random pings on their phones asking what they were thinking about. Even during almost every activity, at least 30% of the time they were elsewhere.","note":"One large study using self-reports, not a mindfulness trial."},
+    {"type":"points","bg":"dawn","heading":"Where it wanders *matters*","items":[
+      {"head":"Pleasant thoughts","body":"Did not lower happiness compared with the activity at hand."},
+      {"head":"Neutral thoughts","body":"Lowered it a little, about 7 points on a 100-point scale."},
+      {"head":"Unpleasant thoughts","body":"Lowered it the most, about 24 points."}]},
+    {"type":"cta","heading":"Find your *Wise Mind*","text":"Short, guided DBT lessons you can do in minutes a day.","footnote":"WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."}
+  ]
+}
