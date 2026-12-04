@@ -13,3 +13,9 @@ Pillar: 6 science, modest and cited / 2 emotions
 Hook: "Before you decide you're falling apart, check how you slept." Careful wording: sleep loss is linked to stronger emotional reactions in lab studies. Not advice to treat any condition. Link to the idea that body state affects feelings, without PLEASE steps.
 ## Don't say
 Do not give sleep prescriptions or hours. Do not imply poor sleep explains anyone's mental health condition. Do not reproduce the PLEASE skill breakdown.
+
+## Verified details (added 2026-12-03)
+- Sample: 26 healthy people, split into a sleep-deprived group (kept awake about 35 hours) and a normal-sleep group; they viewed 100 images that started neutral and became increasingly unpleasant. Source: EurekAlert release https://www.eurekalert.org/news-releases/514232
+- The release quotes the emotional centers as "over 60% more reactive" after sleep deprivation (a press quote; underlying statistics not in the release) and describes a reduced link to prefrontal regions.
+- Caveats: small sample; fMRI measures blood flow indirectly; the senior author said it is early days and links to psychiatric conditions are possibilities, not established.
+- Slide-ready specific: "26 people, about 35 hours awake: emotional brain areas were reported as over 60% more reactive to unpleasant images." Always say "in one small study".

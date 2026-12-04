@@ -57,7 +57,7 @@ Source of truth for facts: `BRAND_STYLE.md` (look), `CURRICULUM.md` (what the ap
 - Zernio MCP connector, TikTok account `mymindiswiseaf`, account id `6b1207e83e4c24b4cccfae58` (Business-app connection suggested by publish id).
 - Slide PNGs are committed to the public repo `dariadobrolinski/wisemind-carosuel-ads` under `carousels/<date>-<slug>/slide_NN.png`; use the raw.githubusercontent.com URLs. Zernio's `validate_media` / `validate_post` fetch them fine.
 - The simple `posts_create` tool has no TikTok settings. Use `call_tool` with name `posts_create_post`, with `tiktok_settings`: privacyLevel PUBLIC_TO_EVERYONE, allowComment true, mediaType photo, photoCoverIndex 0, autoAddMusic true (Daria wants auto music; TikTok suggests chill instrumentals on her account), contentPreviewConfirmed true, expressConsentGiven true, description = full caption with the 5 hashtags. `content` = the title (90 chars max, hashtags are stripped).
-- For approval before publishing: use `requires_approval: true` with `scheduled_for` (the post stays pending_approval until reviewed), or `is_draft: true`. TikTok posts cannot be unpublished through the API; Daria deletes in TikTok.
+- Approval: as of 2026-12-03 Daria turned OFF manual approval. Daily runs schedule the post with `scheduled_for` and `timezone` (no `requires_approval`, no `publish_now`) after all checks pass, so it goes live at the slot time unless Daria deletes it first. TikTok posts cannot be unpublished through the API; Daria deletes in TikTok.
 - Posts show status `publishing` for several minutes before going live. Re-check with `posts_get`.
 - Test posts: use privacyLevel SELF_ONLY.
 
@@ -77,7 +77,7 @@ Content pillars (2 per day): 1 when to use which skill; 2 what your emotions are
 2. Every slide traces to a claim in the fact sheet. Prefer Linehan's manual, peer-reviewed work, NIH/NIMH/APA and similar.
 3. An independent check (fresh context) verifies each claim, flags overreach, giveaways, safety issues, misattribution, texting scenarios, thin slides.
 4. Code checks from section 6.
-5. Human approval stays on: Daria approves each post before it publishes.
+5. Human approval was turned off by Daria on 2026-12-03. Steps 1-4 are therefore the only gate: if any check fails or a problem cannot be fixed, do not post, and push-notify Daria. Daria can still delete a scheduled post in Zernio before it goes live.
 
 ## 9. Posted log (do not repeat)
 - 2026-12-03: "The 3 states of mind in DBT" (Emotion Mind / Reasonable Mind / Wise Mind). First post went public and Daria deleted it so the music could be redone; the v3 version is the approved style.
@@ -85,3 +85,13 @@ Content pillars (2 per day): 1 when to use which skill; 2 what your emotions are
 
 ## 10. UI manifest (TODO)
 Needs real app screenshots; the four JPEGs in the project are personal photos, not app screens. Until then carousels are text and brand only and must not describe UI beyond APP_LAYOUT.md.
+
+
+## 11. Specificity rule (added 2026-12-03, Daria: "not generic, actually helpful")
+Every carousel must teach the viewer something specific they did not already know, drawn from the topic file:
+- Slide 2 (and 3 if used) must contain at least one concrete specific: a number, a named study with its design (who, how many, what was compared), a surprising finding, or a precise distinction. Generic advice ("be kind to yourself", "take a breath", "it's okay to feel") is not enough on its own.
+- State the finding in plain words with the honest size and limit ("one small study", "effects were modest", "30 people") instead of hype. Specific and modest beats vague and bold.
+- Give the viewer one takeaway they can use today that is NOT a skill step or exercise: a reframe, a pattern to recognise, or a myth they can drop. Keep skill steps, acronyms, exercises and takeaway lines in the app.
+- Check the topic's "App overlap" and its "Don't say" list; if overlap is HIGH, use only the myth-bust or research angle.
+- Keep the 988 line and the "skill practice, not therapy" line. Never present research as proof that WiseMind helps or treats any condition.
+- The independent reviewer must also flag any slide that is generic (could appear in any wellness post) and send it back for a concrete specific.
