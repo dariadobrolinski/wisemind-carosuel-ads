@@ -1,0 +1,46 @@
+{
+ "title": "Still upset an hour later? What research says about how long feelings last",
+ "description": "Still feeling it an hour later? That's not a flaw. 🌿 In one study of 233 high-school students recalling recent emotional experiences across 27 emotions, how long a feeling lasted varied a lot, and event importance and rumination together accounted for almost half of that variation. Which feeling stays with you the longest? Tell me in the comments. WiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #emotionregulation #DBT #feelings #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 108,
+   "headline": "Still upset an hour later? That's *not* a *flaw.*",
+   "sub": "Feelings can last seconds, or hours."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "27",
+   "label": "emotions compared, and how long they lasted varied *widely*",
+   "detail": "233 high-school students recalled recent emotional experiences. Sadness lasted longest. Shame, surprise and fear were among the shortest.",
+   "note": "One study based on memory, in teenagers."
+  },
+  {
+   "type": "points",
+   "bg": "ember",
+   "heading": "What went with *longer* feelings",
+   "items": [
+    {
+     "head": "A bigger deal",
+     "body": "Events that mattered more went with longer feelings."
+    },
+    {
+     "head": "Replaying it",
+     "body": "More rumination went with longer feelings too."
+    },
+    {
+     "head": "The 90-second rule",
+     "body": "A popular claim says feelings fade in 90 seconds. Research finds a wide range."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}

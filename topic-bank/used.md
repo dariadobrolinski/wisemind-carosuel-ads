@@ -4,3 +4,4 @@
 - 2026-12-03: mind-wandering (Killingsworth & Gilbert 2010; topic 09). Scheduled for 8:40 PM ET.
 - 2026-12-04: venting anger (topic 10): carousel made but pulled before posting (Daria: did not make sense). Not posted.
 - 2026-12-04: the liking gap (Boothby et al. 2018; topic 12), v2 rewrite. Scheduled for 1:00 PM ET.
+- 2026-12-04: how long feelings last (Verduyn & Lavrijsen 2015; topic 19). Scheduled for 7:00 PM ET.
