@@ -1,0 +1,46 @@
+{
+ "title": "Does venting anger backfire? What a 600-student experiment found",
+ "description": "Ever been told to just get it out? 🌿 In a well-known lab experiment (Bushman, 2002), 600 students were angered on purpose. The group that hit a punching bag while stewing on the person who upset them ended up the angriest, and the most aggressive on a later noise task. The group that sat quietly for about 2 minutes reported the lowest anger. It was one study with college students, so it's a clue, not a rule. It isn't advice to hit anything or to bottle anger up, and it says nothing about talking with someone who supports you. What do you do when anger shows up fast? Tell me in the comments. WiseMind teaches short DBT lessons for big feelings, a few minutes a day. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #angermanagement #emotionregulation #DBT #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "ember",
+   "head_size": 112,
+   "headline": "\"Just let it out\" might make your *anger* *bigger.*",
+   "sub": "A 600-student anger experiment found something unexpected."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "600",
+   "label": "students were *angered* on purpose",
+   "detail": "A fake partner harshly criticized their essay. Then they were randomly split into 3 groups of 200.",
+   "note": "Bushman (2002). One lab experiment, college students, self-reported anger. Sitting quietly was a comparison group, not a tested strategy."
+  },
+  {
+   "type": "points",
+   "bg": "dawn",
+   "heading": "Results by group",
+   "items": [
+    {
+     "head": "Bag + stewing on them",
+     "body": "Highest anger. Most aggressive on a later noise task."
+    },
+    {
+     "head": "Bag + fitness thoughts",
+     "body": "Anger in between."
+    },
+    {
+     "head": "Sat quietly, about 2 min",
+     "body": "Lowest anger, close to the fitness group."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
