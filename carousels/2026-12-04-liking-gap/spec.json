@@ -1,0 +1,47 @@
+{
+ "title": "People often underestimate how much others liked them. 5 studies found it",
+ "description": "Ever replay a conversation and decide they must think you're boring? 🌿 In five studies (Boothby and colleagues, 2018), people kept underestimating how much their conversation partner liked them and enjoyed their company. It showed up in 5-minute chats between strangers, and among first-years living together over about nine months. Researchers suspect we judge ourselves harder than we judge the other person, and are too busy in our own heads to notice the signs. It's mostly student samples and self-report, so it doesn't mean everyone likes you, just that the usual error leans toward underestimating. What's the conversation you keep replaying? Tell me in the comments. Conversations and connection are a whole skill area in DBT, and WiseMind's Interpersonal Effectiveness module covers 9 DBT skills for it. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #DBT #interpersonaleffectiveness #communication #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 112,
+   "headline": "They probably liked you *more* than you *think.*",
+   "sub": "About that conversation you keep replaying."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "5 studies",
+   "num_size": 150,
+   "label": "people *underestimated* how much their partner liked them",
+   "detail": "From 5-minute chats between strangers to Yale first-years living in suites. The gap showed up at almost every check-in over about nine months.",
+   "note": "Boothby et al. (2018). Mostly students, self-reported. Doesn't mean everyone likes you."
+  },
+  {
+   "type": "points",
+   "bg": "ember",
+   "heading": "Why we may *miss* it",
+   "items": [
+    {
+     "head": "We may be harsh on ourselves",
+     "body": "More negative thoughts about how we came across (\"I talked too much\") than about them."
+    },
+    {
+     "head": "We may be busy in our heads",
+     "body": "Focused on ourselves or what to say next, so signs of liking slip by."
+    },
+    {
+     "head": "Still just a theory",
+     "body": "Researchers proposed these reasons. They weren't directly tested."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Talking is a *skill*",
+   "text": "WiseMind's Interpersonal Effectiveness module covers 9 DBT skills for relationships and connection.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
