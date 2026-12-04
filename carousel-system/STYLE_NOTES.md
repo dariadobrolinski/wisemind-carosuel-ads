@@ -84,6 +84,7 @@ Content pillars (2 per day): 1 when to use which skill; 2 what your emotions are
 5. Human approval was turned off by Daria on 2026-12-03. Steps 1-4 are therefore the only gate: if any check fails or a problem cannot be fixed, do not post, and push-notify Daria. Daria can still delete a scheduled post in Zernio before it goes live.
 
 ## 9. Posted log (do not repeat)
+- 2026-12-03: "Your mind wanders almost half the day" (topic 09, mind-wandering study).
 - 2026-12-03: "The 3 states of mind in DBT" (Emotion Mind / Reasonable Mind / Wise Mind). First post went public and Daria deleted it so the music could be redone; the v3 version is the approved style.
 - Earlier carousels in other chats (from Daria's history): saveable DBT cheat sheet, flow chart, radical acceptance, STOP, TIPP. Check with Daria or her TikTok before reusing those topics.
 
