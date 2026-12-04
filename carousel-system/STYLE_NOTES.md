@@ -100,3 +100,9 @@ Every carousel must teach the viewer something specific they did not already kno
 - Check the topic's "App overlap" and its "Don't say" list; if overlap is HIGH, use only the myth-bust or research angle.
 - Keep the 988 line and the "skill practice, not therapy" line. Never present research as proof that WiseMind helps or treats any condition.
 - The independent reviewer must also flag any slide that is generic (could appear in any wellness post) and send it back for a concrete specific.
+
+
+## 12. What the performance data says (maintained by the daily performance review)
+Source: carousel-system/PERFORMANCE.md. Read this before picking a topic, hook or slide types. These are soft preferences learned from Daria's own account. They never override sections 0 and 4 (Daria's rules, safety, accuracy), and a pattern needs at least 3 mature posts per group before it is written here.
+- Status 2026-12-04: not enough data yet (2 provisional posts). Default behaviour stays as in sections 0-11.
+
