@@ -1,0 +1,340 @@
+"""Render a WiseMind TikTok carousel (3:4, 1080x1440) from a JSON spec, following BRAND_STYLE.md.
+
+Usage: python3 make_carousel.py spec.json out_dir logo.png lexend.ttf cta.png
+Slide types: hook, text, takeaway, cta (open layouts, warm blooms, no cards)
+"""
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
+
+W, H = 1080, 1440
+MARGIN = 96
+
+# Base palette (BRAND_STYLE.md)
+CREAM_GRAIN = "#F4EDE1"
+CARD = "#FFFDF9"
+CHARCOAL = "#3D3A35"
+SECONDARY = "#6F6961"
+TERTIARY = "#8A8177"
+BORDER = "#D8D0C4"
+
+MODULES = {
+    "mindfulness": {"name": "Mindfulness", "main": "#D9C8F0", "pair": "#CFE2C3", "third": "#F2CFDD", "strong": "#675879", "soft": "#EEE8F2"},
+    "distress": {"name": "Distress Tolerance", "main": "#C6DDB5", "pair": "#F3E3A2", "third": "#BFE3D2", "strong": "#526A4A", "soft": "#E6EDE2"},
+    "emotion": {"name": "Emotion Regulation", "main": "#F7C9A2", "pair": "#F3C3D3", "third": "#F5E1A4", "strong": "#9A573F", "soft": "#F4E2DA"},
+    "interpersonal": {"name": "Interpersonal Effectiveness", "main": "#BED6F2", "pair": "#D8C9F0", "third": "#BCE6E1", "strong": "#5F718A", "soft": "#E4EAF0"},
+}
+
+_FONT_PATH = None
+
+
+def rgb(hex_):
+    hex_ = hex_.lstrip("#")
+    return tuple(int(hex_[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def mix(c1, c2, t):
+    a, b = rgb(c1), rgb(c2)
+    return tuple(int(round(a[i] * (1 - t) + b[i] * t)) for i in range(3))
+
+
+def lexend(weight, size):
+    f = ImageFont.truetype(_FONT_PATH, size)
+    f.set_variation_by_axes([weight])
+    return f
+
+
+# ---------- backgrounds ----------
+
+def _blooms(base_hex, blobs, seed=7, grain=0.25):
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    arr = np.ones((H, W, 3), np.float32) * np.array(rgb(base_hex), np.float32)
+    for cx, cy, radius, color, opacity in blobs:
+        d = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2) / radius
+        a = (opacity * np.clip(1 - d, 0, 1) ** 1.5)[..., None]
+        arr = arr * (1 - a) + np.array(rgb(color), np.float32) * a
+    arr /= 255.0
+    rng = np.random.default_rng(seed)
+    noise = np.clip(rng.normal(0.5, 0.2, (H, W)), 0, 1)[..., None]
+    overlay = np.where(arr < 0.5, 2 * arr * noise, 1 - 2 * (1 - arr) * (1 - noise))
+    arr = arr * (1 - grain) + overlay * grain
+    return Image.fromarray((np.clip(arr, 0, 1) * 255).astype(np.uint8), "RGB")
+
+
+def bg_cream():
+    return _blooms(CREAM_GRAIN, [
+        (W, 0, 0.62 * H, "#EDD39F", 1.0),            # gold, top-right
+        (0, 0.42 * H, 0.52 * H, "#EBC9BC", 0.85),    # blush, left edge a bit above middle
+        (W, H, 0.62 * H, "#C9D6B9", 1.0),            # sage, bottom-right
+    ], grain=0.26)
+
+
+def bg_module(module):
+    m = MODULES[module]
+    return _blooms(CREAM_GRAIN, [
+        (0.15 * W, 0.22 * H, 0.75 * H, m["main"], 1.0),
+        (0.05 * W, 0.02 * H, 0.35 * H, "#B5D0A2", 0.55),
+        (0.92 * W, 0.52 * H, 0.6 * H, m["pair"], 0.95),
+        (0.35 * W, 1.02 * H, 0.65 * H, m["third"], 0.95),
+    ], seed=11, grain=0.22)
+
+
+
+WARM = {
+    # (cx, cy, radius, color, opacity) as fractions of W/H; warm orange / pink / purple blooms
+    "dawn":  [(1.00, 0.02, 0.66, "#F7C9A2", 1.0), (0.00, 0.46, 0.56, "#F3C3D3", 0.95), (1.00, 1.00, 0.66, "#D9C8F0", 1.0)],
+    "ember": [(0.95, 0.10, 0.70, "#F7C9A2", 1.0), (0.05, 0.62, 0.60, "#F3C3D3", 1.0), (0.70, 1.02, 0.55, "#EBC9BC", 0.95)],
+    "cool":  [(0.05, 0.05, 0.66, "#D9C8F0", 1.0), (1.00, 0.55, 0.60, "#BED6F2", 0.85), (0.30, 1.02, 0.60, "#F3C3D3", 0.85)],
+    "split": [(0.95, 0.02, 0.55, "#F7C9A2", 1.0), (0.02, 0.30, 0.45, "#F3C3D3", 0.95), (0.05, 0.98, 0.60, "#D9C8F0", 1.0), (1.00, 0.72, 0.50, "#BED6F2", 0.9)],
+    "blend": [(0.10, 0.12, 0.66, "#D9C8F0", 1.0), (1.00, 0.45, 0.62, "#F7C9A2", 1.0), (0.25, 1.02, 0.66, "#F3C3D3", 1.0)],
+}
+
+
+def bg_warm(variant="dawn", seed=7):
+    blobs = [(cx * W, cy * H, r * H, col, op) for cx, cy, r, col, op in WARM[variant]]
+    return _blooms(CREAM_GRAIN, blobs, seed=seed, grain=0.24)
+
+
+# ---------- drawing helpers ----------
+
+def wrap(draw, text, font, max_w):
+    lines = []
+    for para in text.split("\n"):
+        cur = ""
+        for w in para.split():
+            trial = f"{cur} {w}".strip()
+            if draw.textlength(trial, font=font) <= max_w:
+                cur = trial
+            else:
+                lines.append(cur)
+                cur = w
+        lines.append(cur)
+    return lines
+
+
+def text_block(draw, x, y, text, font, fill, max_w, line_h, align="left"):
+    for line in wrap(draw, text, font, max_w):
+        lx = x if align == "left" else x + (max_w - draw.textlength(line, font=font)) / 2
+        draw.text((lx, y), line, font=font, fill=fill)
+        y += line_h
+    return y
+
+
+def block_height(draw, text, font, max_w, line_h):
+    return len(wrap(draw, text, font, max_w)) * line_h
+
+
+def eyebrow(draw, y, text, fill, align="left", x=MARGIN):
+    font = lexend(600, 30)
+    tracking = 6.0
+    text = text.upper()
+    total = sum(draw.textlength(c, font=font) + tracking for c in text) - tracking
+    cx = x if align == "left" else (W - total) / 2
+    for c in text:
+        draw.text((cx, y), c, font=font, fill=fill)
+        cx += draw.textlength(c, font=font) + tracking
+
+
+def logo_block(img, draw, logo_path, y_top, height=76):
+    logo = Image.open(logo_path).convert("RGBA")
+    r = height / logo.height
+    logo = logo.resize((int(logo.width * r), height), Image.LANCZOS)
+    white = Image.new("RGBA", logo.size, "white")
+    white.alpha_composite(logo)
+    x = (W - logo.width) // 2
+    region = img.crop((x, y_top, x + logo.width, y_top + logo.height))
+    img.paste(ImageChops.multiply(region, white.convert("RGB")), (x, y_top))
+    f = lexend(500, 26)
+    t = "dbtwisemind.com"
+    draw.text(((W - draw.textlength(t, font=f)) / 2, y_top + logo.height + 14), t, font=f, fill=mix(SECONDARY, CREAM_GRAIN, 0.2))
+
+
+def page_marker(draw, i, n):
+    f = lexend(500, 26)
+    t = f"{i}/{n}"
+    draw.text((W - MARGIN - draw.textlength(t, font=f), H - 96), t, font=f, fill=TERTIARY)
+
+
+def card(img, box, strong, radius=54):
+    x0, y0, x1, y1 = box
+    shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle((x0, y0 + 6, x1, y1 + 6), radius, fill=rgb(strong) + (36,))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(10))
+    base = img.convert("RGBA")
+    base.alpha_composite(shadow)
+    d = ImageDraw.Draw(base)
+    d.rounded_rectangle(box, radius, fill=CARD, outline=mix(CARD, strong, 0.2), width=3)
+    return base.convert("RGB")
+
+
+# ---------- slide builders ----------
+PLUM = "#675879"
+BERRY = "#A05C74"
+TERRA = "#9A573F"
+SKY = "#5F718A"
+
+
+def rich_lines(draw, text, font, max_w):
+    """Wrap text where words written as *word* get the accent colour. Returns list of lists of (word, accent)."""
+    lines, cur, cur_w = [], [], 0
+    space = draw.textlength(" ", font=font)
+    for raw in text.split(" "):
+        acc = raw.startswith("*") and raw.endswith("*") and len(raw) > 2
+        w = raw.strip("*")
+        ww = draw.textlength(w, font=font)
+        if cur and cur_w + space + ww > max_w:
+            lines.append(cur)
+            cur, cur_w = [], 0
+        cur_w += (space if cur else 0) + ww
+        cur.append((w, acc))
+    lines.append(cur)
+    return lines
+
+
+def rich_block(draw, x, y, text, font, fill, accent, max_w, line_h, align="center"):
+    space = draw.textlength(" ", font=font)
+    for line in rich_lines(draw, text, font, max_w):
+        total = sum(draw.textlength(w, font=font) for w, _ in line) + space * (len(line) - 1)
+        cx = x + (max_w - total) / 2 if align == "center" else x
+        for w, acc in line:
+            draw.text((cx, y), w, font=font, fill=accent if acc else fill)
+            cx += draw.textlength(w, font=font) + space
+        y += line_h
+    return y
+
+
+def rich_height(draw, text, font, max_w, line_h):
+    return len(rich_lines(draw, text, font, max_w)) * line_h
+
+
+def slide_hook(s, ctx, i, n):
+    img = bg_warm(s.get("bg", "dawn"), seed=3)
+    d = ImageDraw.Draw(img)
+    f_head = lexend(500, s.get("head_size", 124))
+    lh = int(s.get("head_size", 124) * 1.21)
+    max_w = W - 2 * 80
+    hh = rich_height(d, s["headline"], f_head, max_w, lh)
+    y = (H - hh) // 2 - 50
+    y = rich_block(d, 80, y, s["headline"], f_head, CHARCOAL, s.get("accent", BERRY), max_w, lh)
+    if s.get("sub"):
+        text_block(d, MARGIN, y + 36, s["sub"], lexend(400, 48), SECONDARY, W - 2 * MARGIN, 66, "center")
+    if s.get("swipe"):
+        f = lexend(600, 36)
+        tw = d.textlength(s["swipe"], font=f)
+        d.text(((W - tw) / 2, H - 330), s["swipe"], font=f, fill=PLUM)
+    logo_block(img, d, ctx["logo"], H - 230)
+    return img
+
+
+def slide_split(s, ctx, i, n):
+    img = bg_warm("split", seed=21)
+    d = ImageDraw.Draw(img)
+    max_w = W - 2 * MARGIN
+    f_name, f_tag, f_desc, f_quote = lexend(500, 90), lexend(600, 34), lexend(400, 44), lexend(500, 52)
+    blocks = []
+    for key, color in (("top", TERRA), ("bottom", SKY)):
+        b = s[key]
+        h = 108 + 56 + block_height(d, b["desc"], f_desc, max_w, 62) + 30 + block_height(d, b["quote"], f_quote, max_w, 70)
+        blocks.append((b, color, h))
+    gap = 150
+    y = (H - (blocks[0][2] + gap + blocks[1][2])) // 2
+    for b, color, h in blocks:
+        y0 = y
+        y = text_block(d, MARGIN, y, b["name"], f_name, color, max_w, 108, "center")
+        y = text_block(d, MARGIN, y, b["tag"], f_tag, mix(color, CREAM_GRAIN, 0.15), max_w, 56, "center")
+        y = text_block(d, MARGIN, y, b["desc"], f_desc, CHARCOAL, max_w, 62, "center") + 30
+        y = text_block(d, MARGIN, y, b["quote"], f_quote, color, max_w, 70, "center")
+        y = y0 + h + gap
+    return img
+
+
+def venn(img, cxl, cxr, cy, r):
+    arr = np.asarray(img.convert("RGB"), np.float32) / 255.0
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+
+    def mask(cx):
+        dist = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2)
+        return np.clip((r - dist) / 3.0, 0, 1)
+
+    ml, mr = mask(cxl), mask(cxr)
+    for m_, col, op in ((ml, "#F6A98A", 0.88), (mr, "#B7A3E6", 0.82)):
+        a = (m_ * op)[..., None]
+        arr = arr * (1 - a) + (np.array(rgb(col), np.float32) / 255.0) * a
+    both = (ml * mr)[..., None]
+    arr = arr * (1 - both * 0.80) + (np.array(rgb("#FFF3DE"), np.float32) / 255.0) * both * 0.80
+    return Image.fromarray((np.clip(arr, 0, 1) * 255).astype(np.uint8), "RGB")
+
+
+def slide_venn(s, ctx, i, n):
+    img = bg_warm("blend", seed=31)
+    r = 265
+    cxl, cxr = 400, 680
+    f_head, f_sub = lexend(500, 94), lexend(400, 46)
+    d0 = ImageDraw.Draw(img)
+    max_w = W - 2 * 80
+    hh = rich_height(d0, s["heading"], f_head, max_w, 114)
+    sh = block_height(d0, s["sub"], f_sub, W - 2 * MARGIN, 64)
+    total = hh + 70 + 2 * r + 60 + sh
+    y0 = (H - total) // 2
+    cy = y0 + hh + 70 + r
+    img = venn(img, cxl, cxr, cy, r)
+    d = ImageDraw.Draw(img)
+    rich_block(d, 80, y0, s["heading"], f_head, CHARCOAL, BERRY, max_w, 114)
+    for txt, cx, size, wt in (("Emotion", (cxl - r + cxr - r) / 2 + 6, 44, 500), ("Reasonable", (cxl + r + cxr + r) / 2 - 6, 40, 500), ("Wise", (cxl + cxr) / 2, 58, 600)):
+        f = lexend(wt, size)
+        d.text((cx - d.textlength(txt, font=f) / 2, cy - size * 0.6), txt, font=f, fill=CHARCOAL)
+    text_block(d, MARGIN, cy + r + 60, s["sub"], f_sub, SECONDARY, W - 2 * MARGIN, 64, "center")
+    return img
+
+
+def slide_cta(s, ctx, i, n):
+    img = bg_warm("dawn", seed=17)
+    d = ImageDraw.Draw(img)
+    max_w = W - 2 * MARGIN
+    f_head, f_body = lexend(500, 80), lexend(400, 44)
+    y = 200
+    y = rich_block(d, MARGIN, y, s["heading"], f_head, CHARCOAL, BERRY, max_w, 118) + 26
+    y = text_block(d, MARGIN, y, s["text"], f_body, SECONDARY, max_w, 64, "center") + 70
+    shot = Image.open(ctx["cta"]).convert("RGBA")
+    sw = 920
+    shot = shot.resize((sw, int(shot.height * sw / shot.width)), Image.LANCZOS)
+    mask = Image.new("L", shot.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, shot.width, shot.height), 56, fill=255)
+    sx, sy = (W - sw) // 2, y
+    shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle((sx, sy + 10, sx + sw, sy + shot.height + 10), 56, fill=rgb(PLUM) + (46,))
+    shadow = shadow.filter(ImageFilter.GaussianBlur(22))
+    base = img.convert("RGBA")
+    base.alpha_composite(shadow)
+    base.paste(shot, (sx, sy), mask)
+    img = base.convert("RGB")
+    d = ImageDraw.Draw(img)
+    if s.get("footnote"):
+        text_block(d, MARGIN, H - 360, s["footnote"], lexend(400, 30), SECONDARY, max_w, 44, "center")
+    logo_block(img, d, ctx["logo"], H - 230)
+    return img
+
+
+BUILDERS = {"hook": slide_hook, "split": slide_split, "venn": slide_venn, "cta": slide_cta}
+
+
+def main():
+    global _FONT_PATH
+    spec_path, out_dir, logo, font, cta = sys.argv[1], Path(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5]
+    _FONT_PATH = font
+    spec = json.loads(Path(spec_path).read_text())
+    out_dir.mkdir(parents=True, exist_ok=True)
+    ctx = {"module": spec.get("module", "mindfulness"), "skill": spec.get("skill", ""), "logo": logo, "cta": cta}
+    slides = spec["slides"]
+    for i, s in enumerate(slides, 1):
+        img = BUILDERS[s["type"]](s, ctx, i, len(slides))
+        assert img.size == (W, H)
+        img.save(out_dir / f"slide_{i:02d}.png", optimize=True)
+    print(f"rendered {len(slides)} slides to {out_dir}")
+
+
+if __name__ == "__main__":
+    main()

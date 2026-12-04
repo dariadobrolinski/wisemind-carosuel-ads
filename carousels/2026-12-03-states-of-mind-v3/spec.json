@@ -1,0 +1,41 @@
+{
+  "module": "mindfulness",
+  "skill": "Wise Mind",
+  "title": "Heart says panic, head says it's fine? The 3 states of mind in DBT",
+  "description": "Ever feel pulled between \"I can't handle this\" and \"it's fine, move on\"? Those are two different states of mind in DBT 🌿\n\nIn DBT (dialectical behavior therapy), there are three: Emotion Mind, Reasonable Mind, and Wise Mind, where the two overlap. Which one are you in today? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #DBTskills #emotionregulation #WiseMind",
+  "slides": [
+    {
+      "type": "hook",
+      "bg": "dawn",
+      "head_size": 108,
+      "headline": "Your heart says *panic.* Your head says *it's* *fine.*",
+      "sub": "Neither one is the whole story."
+    },
+    {
+      "type": "split",
+      "top": {
+        "name": "Emotion Mind",
+        "tag": "HOT AND URGENT",
+        "desc": "Ruled by moods, feelings and urges. Facts take a back seat.",
+        "quote": "“I have to deal with this right now.”"
+      },
+      "bottom": {
+        "name": "Reasonable Mind",
+        "tag": "COOL AND LOGICAL",
+        "desc": "Ruled by facts and logic. Great for planning, but feelings get left out.",
+        "quote": "“It’s fine. How I feel doesn’t matter.”"
+      }
+    },
+    {
+      "type": "venn",
+      "heading": "Wise Mind lives in the *overlap*",
+      "sub": "It's where feelings and facts both get a say. It often feels settled, even when the answer isn't easy."
+    },
+    {
+      "type": "cta",
+      "heading": "Find your *Wise Mind*",
+      "text": "Short, guided DBT lessons you can do in minutes a day.",
+      "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+    }
+  ]
+}
