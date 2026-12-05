@@ -1,0 +1,46 @@
+{
+  "title": "Nervous before something big? In a few experiments, “I’m excited” beat “stay calm”",
+  "description": "Big moment coming up and your heart is racing? In a few lab experiments, people who said \"I am excited\" did better than people who said they were calm. Nerves and excitement are both high-energy states, so the idea is that reframing may fit your body better than fighting the energy 🌿\n\nThese were short tasks like speeches, math and karaoke, not anxiety disorders, so take it as an interesting finding, not a rule. Big moment coming up: are you nervous or excited? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #anxiety #performanceanxiety #DBT #WiseMind",
+  "slides": [
+    {
+      "type": "hook",
+      "bg": "ember",
+      "head_size": 112,
+      "headline": "Stop telling yourself to *calm* *down.*",
+      "sub": "Nerves and excitement are both high-energy states."
+    },
+    {
+      "type": "stat",
+      "bg": "blend",
+      "number": "~8%",
+      "label": "higher math scores for people told to *get excited*",
+      "detail": "188 people were told to get excited, to stay calm, or given nothing to say before a math task. The excited group scored about 8% higher than both other groups.",
+      "note": "One short lab task about performance nerves, not anxiety disorders."
+    },
+    {
+      "type": "points",
+      "bg": "dawn",
+      "heading": "Same body. Different *story.*",
+      "items": [
+        {
+          "head": "Speeches",
+          "body": "In a study of 140 people, those who said “I am excited” gave longer speeches and were rated more persuasive, competent and relaxed than those who said “I am calm.”"
+        },
+        {
+          "head": "Karaoke",
+          "body": "113 people said they felt excited, calm or anxious, then sang on a karaoke game. Its scores: roughly 80% (excited), about 69% (calm), about 53% (anxious)."
+        },
+        {
+          "head": "The limit",
+          "body": "Short, artificial tasks. This is not advice for living with anxiety."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Find your *Wise Mind*",
+      "text": "Short, guided DBT lessons you can do in minutes a day.",
+      "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+    }
+  ]
+}
