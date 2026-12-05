@@ -104,5 +104,5 @@ Every carousel must teach the viewer something specific they did not already kno
 
 ## 12. What the performance data says (maintained by the daily performance review)
 Source: carousel-system/PERFORMANCE.md. Read this before picking a topic, hook or slide types. These are soft preferences learned from Daria's own account. They never override sections 0 and 4 (Daria's rules, safety, accuracy), and a pattern needs at least 3 mature posts per group before it is written here.
-- Status 2026-12-04: not enough data yet (2 provisional posts). Default behaviour stays as in sections 0-11.
+- Status 2026-12-05: not enough data yet (4 posts, 0 mature; oldest is ~36h). No pattern is supported; with n=1 per pillar, hook style, slot and slide-type group, differences are noise. Default behaviour stays as in sections 0-11. Only observation worth watching (provisional, low confidence): the liking-gap post has the highest completion rate (20.7% vs 7-13%). Zero comments on all 4 posts so far, so no caption question style can be compared yet.
 
