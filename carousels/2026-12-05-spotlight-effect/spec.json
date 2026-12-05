@@ -1,0 +1,47 @@
+{
+ "title": "That embarrassing moment you keep replaying? In studies, fewer people noticed it",
+ "description": "Still cringing over something embarrassing? In lab experiments, students wearing an embarrassing T-shirt guessed about half the room would notice it. About a quarter did. It's often called the spotlight effect 🌿\n\nThese were short lab studies with students, so it doesn't mean nobody ever notices, just that it's often fewer people than it feels like. What's the most embarrassing thing you were sure everyone saw? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #psychology #spotlighteffect #DBT #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 100,
+   "headline": "Embarrassing moment? *Fewer* people *noticed* than you think.",
+   "sub": "In lab studies, at least. It's called the spotlight effect."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "About 1 in 4",
+   "label": "people noticed the *embarrassing* T-shirt",
+   "detail": "Students wore a T-shirt of a singer their peers found uncool and guessed about half the room would notice it. About a quarter did.",
+   "note": "Short lab experiments with students. It doesn't mean nobody ever notices.",
+   "num_size": 150
+  },
+  {
+   "type": "points",
+   "bg": "dawn",
+   "heading": "It wasn't just *shirts.*",
+   "items": [
+    {
+     "head": "Flattering shirts too",
+     "body": "People overestimated how many others noticed a flattering shirt as well."
+    },
+    {
+     "head": "Group discussions",
+     "body": "People overestimated how much their own remarks stood out to others, the good ones and the bad ones."
+    },
+    {
+     "head": "Outside observers",
+     "body": "People who watched a recording of the room also guessed about a quarter, which suggests the extra attention was in the wearer's own perception."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
