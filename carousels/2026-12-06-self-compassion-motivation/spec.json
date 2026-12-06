@@ -1,0 +1,47 @@
+{
+ "title": "Afraid that being kind to yourself makes you lazy? One experiment found the opposite",
+ "description": "Do you worry that going easy on yourself after a mistake means you'll stop trying? In one experiment, students who got a self-compassionate message after a hard quiz studied longer for the next one than students who got a self-esteem boost or no message at all 🌿\n\nIt was one quiz with university students, so it isn't proof that kindness always beats pressure, just a reason to question the idea that the inner critic is what keeps you going. What's the harshest thing you say to yourself when you slip up? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #selfcompassion #psychology #motivation #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 100,
+   "headline": "You don't need to be *hard* on yourself to *improve.*",
+   "sub": "One study: kindness after a mistake led to more studying, not less."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "51% longer",
+   "label": "study time after *kindness*",
+   "detail": "86 students took a hard vocabulary quiz. Those told that finding it difficult is common, and not to be too hard on themselves, studied 51% longer for the next one than students who got no message at all.",
+   "note": "One quiz, undergraduates at one university. Not a clinical result.",
+   "num_size": 150
+  },
+  {
+   "type": "points",
+   "bg": "dawn",
+   "heading": "Three responses after a *hard* quiz",
+   "items": [
+    {
+     "head": "Kind and \"this is common\"",
+     "body": "These students studied the longest for the next quiz."
+    },
+    {
+     "head": "A self-esteem boost",
+     "body": "Told they must be intelligent to have got in. The kind group studied 33% longer than these students."
+    },
+    {
+     "head": "No message",
+     "body": "The kind group studied 51% longer than these students."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}

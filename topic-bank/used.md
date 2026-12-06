@@ -7,3 +7,4 @@
 - 2026-12-04: how long feelings last (Verduyn & Lavrijsen 2015; topic 19). Scheduled for 7:00 PM ET.
 - 2026-12-05: anxious or excited (topic 16; Brooks 2014). Scheduled for 1:00 PM ET.
 - 2026-12-05: the spotlight effect (Gilovich, Medvec & Savitsky 2000; topic 13). Scheduled for 7:00 PM ET.
+- 2026-12-06: self-compassion and motivation (Breines & Chen 2012; topic 20). Scheduled for 1:00 PM ET.
