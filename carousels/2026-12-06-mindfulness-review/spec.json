@@ -1,0 +1,47 @@
+{
+ "title": "Mindfulness isn't magic. Here's what a review of 47 trials actually found",
+ "description": "Curious what the research really says about mindfulness? One big review pooled 47 trials with more than 3,500 people. On average in the trials, mindfulness meditation programs showed small improvements in anxiety and depression (rated moderate evidence), with low or insufficient evidence for things like sleep, attention or weight. It also found no evidence they beat other active approaches 🌿\n\nThat was a 2014 review (Goyal et al., JAMA Internal Medicine) of structured programs with trained teachers, so it says nothing about any one app or habit. Honest and modest is still useful to know. What did you expect mindfulness to do for you? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #mindfulness #DBT #psychology #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 104,
+   "headline": "Mindfulness isn't *magic.* Here's what the *research* says.",
+   "sub": "A big review, honestly read."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "47 trials",
+   "label": "pooled in one big *review*",
+   "detail": "More than 3,500 people took part in mindfulness meditation programs across these trials.",
+   "note": "Published in 2014. Structured programs with trained teachers, not casual app use.",
+   "num_size": 170
+  },
+  {
+   "type": "points",
+   "bg": "dawn",
+   "heading": "What the *evidence* showed",
+   "items": [
+    {
+     "head": "Moderate evidence",
+     "body": "Small improvements in anxiety and depression, on average in trials."
+    },
+    {
+     "head": "Low or insufficient evidence",
+     "body": "For sleep, attention and weight."
+    },
+    {
+     "head": "No evidence",
+     "body": "That it beat exercise, drugs or other behavioral therapies."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
