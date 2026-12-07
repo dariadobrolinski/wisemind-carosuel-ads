@@ -1,0 +1,48 @@
+{
+ "title": "Scared to ask? Studies found people underestimate how often others agree to a request",
+ "description": "Do you expect a \"no\" before you've even asked? In a series of studies, people underestimated how likely others were to agree to a direct request for help, in lab and real settings 🌿\n\nPart of the reason: the person asking focuses on how much they're imposing, and misses how awkward it feels to say no. This isn't a promise of a yes, and a no is still normal. It's just that we may predict the answer worse than we think. What's something you've been afraid to ask for? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #psychology #relationships #askforhelp #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "ember",
+   "head_size": 100,
+   "y_shift": -40,
+   "headline": "Asking feels *scarier* than the *answer* usually is.",
+   "sub": "People underestimated how often others agree to a direct ask."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "~50%",
+   "label": "overestimate in how many people they'd need to *ask*",
+   "detail": "In studies of requests like borrowing a stranger's phone or asking someone to walk two blocks, people overestimated by about 50% how many people they'd need to ask.",
+   "note": "Specific settings; no sample sizes given.",
+   "num_size": 150
+  },
+  {
+   "type": "points",
+   "bg": "dawn",
+   "heading": "Why we *underestimate* a yes",
+   "items": [
+    {
+     "head": "Askers count the cost",
+     "body": "They focus on the imposition and miss how awkward it is to say no."
+    },
+    {
+     "head": "Hints vs. asking",
+     "body": "Askers thought a hint or a look would do. Helpers said they'd be much more likely to help when asked point blank."
+    },
+    {
+     "head": "Same pattern, fundraisers",
+     "body": "Volunteers expected to approach about 50% more people than needed, and underestimated the average gift by $17."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}

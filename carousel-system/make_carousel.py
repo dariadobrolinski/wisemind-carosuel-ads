@@ -217,7 +217,7 @@ def slide_hook(s, ctx, i, n):
     lh = int(s.get("head_size", 124) * 1.21)
     max_w = W - 2 * 80
     hh = rich_height(d, s["headline"], f_head, max_w, lh)
-    y = (H - hh) // 2 - 50
+    y = (H - hh) // 2 - 50 + s.get("y_shift", 0)
     y = rich_block(d, 80, y, s["headline"], f_head, CHARCOAL, s.get("accent", BERRY), max_w, lh)
     if s.get("sub"):
         text_block(d, MARGIN, y + 36, s["sub"], lexend(400, 48), SECONDARY, W - 2 * MARGIN, 66, "center")
