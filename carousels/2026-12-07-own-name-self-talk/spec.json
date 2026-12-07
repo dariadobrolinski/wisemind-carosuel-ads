@@ -1,0 +1,53 @@
+{
+ "title": "Using your own name in your head: what lab studies found about emotional reactivity",
+ "description": "Ever notice how differently you talk to yourself than to a friend? In lab studies, people who thought about upsetting images using their own name instead of \"I\" showed a lower brain marker of emotional reactivity within about a second 🌿\n\nBrain measures also suggested it wasn't any more effortful than using \"I\". These were lab tasks with upsetting images and memories, with short-term effects and small samples, so it's an interesting finding, not a promise. Do you talk to yourself nicer or meaner than you'd talk to a friend? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #psychology #selftalk #emotionregulation #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 120,
+   "headline": "Try saying your own *name* in your *head.*",
+   "sub": "One tiny wording change, tested."
+  },
+  {
+   "type": "split",
+   "top": {
+    "name": "“I”",
+    "tag": "THE USUAL WAY",
+    "desc": "Thinking about it from the inside.",
+    "quote": "“Why am I upset?”"
+   },
+   "bottom": {
+    "name": "Your name",
+    "tag": "THE TWIST IN THE STUDIES",
+    "desc": "Thinking about it by name, like it's someone else. The researchers' example:",
+    "quote": "“Why is John upset?”"
+   }
+  },
+  {
+   "type": "points",
+   "bg": "ember",
+   "heading": "What the *studies* found",
+   "items": [
+    {
+     "head": "Within a second",
+     "body": "In one EEG study, using their name lowered a brain marker of emotional reactivity within a second of seeing upsetting images."
+    },
+    {
+     "head": "Not more effortful",
+     "body": "Brain measures suggested it took no more effort than using “I”."
+    },
+    {
+     "head": "The honest limit",
+     "body": "Short-term effects in small lab studies. Not shown to help in real crises."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
