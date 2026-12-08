@@ -1,0 +1,14 @@
+{
+  "title": "Which DBT skill area fits the moment? A quick cheat sheet of all 4",
+  "description": "Not every hard moment needs the same kind of skill. DBT groups its skills into four areas, and two are acceptance-oriented and two are change-oriented 🌿\n\nMindfulness and distress tolerance are the acceptance side. Emotion regulation and interpersonal effectiveness are the change side. Save this one for the next time you're not sure where to start. Which area do you reach for most? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #DBTskills #emotionregulation #WiseMind",
+  "slides": [
+    {"type":"hook","bg":"dawn","head_size":98,"headline":"Which kind of *hard* *moment* is this?","sub":"DBT has four skill areas. Here's what each one is for."},
+    {"type":"points","bg":"ember","heading":"The *acceptance* side","items":[
+      {"head":"Mindfulness","body":"Noticing thoughts, feelings and sensations before reacting. Fits when you're on autopilot."},
+      {"head":"Distress tolerance","body":"Getting through a crisis or very intense emotion without making it worse. Fits when you're overwhelmed right now."}]},
+    {"type":"points","bg":"blend","heading":"The *change* side","items":[
+      {"head":"Emotion regulation","body":"Understanding your emotions and easing emotional suffering. Fits when you can't name what you feel."},
+      {"head":"Interpersonal effectiveness","body":"Keeping healthy relationships and your self-respect. Fits when asking or saying no is hard."}]},
+    {"type":"cta","heading":"Find your *Wise Mind*","text":"Short, guided DBT lessons you can do in minutes a day.","footnote":"WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."}
+  ]
+}

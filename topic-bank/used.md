@@ -11,3 +11,4 @@
 - 2026-12-06: what mindfulness research shows (Goyal et al. 2014; topic 23). Scheduled for 7:00 PM ET.
 - 2026-12-07: just ask / people underestimate yes (Flynn & Lake 2008; topic 14). Scheduled for 1:00 PM ET.
 - 2026-12-07: talking to yourself by name / third-person self-talk (Moser et al. 2017; topic 15). Scheduled for 7:00 PM ET.
+- 2026-12-08: the four DBT skill areas cheat sheet (topic 01). Scheduled for 1:00 PM ET.
