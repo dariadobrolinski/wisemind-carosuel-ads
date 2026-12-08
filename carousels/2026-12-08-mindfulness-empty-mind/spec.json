@@ -1,0 +1,49 @@
+{
+ "title": "Can't stop thinking when you try mindfulness? You're not doing it wrong",
+ "description": "If you've ever tried mindfulness and thought \"my mind won't be quiet, so I'm bad at this,\" here's the good news: the idea that you have to empty your mind is a myth 🌿\n\nMindfulness is about noticing your thoughts, emotions and sensations without reacting to them. And when your mind wanders, catching that is mindfulness too.\n\nDid you believe the empty-mind idea too? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #mindfulness #DBT #DBTskills #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 100,
+   "headline": "You're not bad at *mindfulness.* Your mind is just *being* a *mind.*",
+   "sub": "The empty-mind idea is a myth."
+  },
+  {
+   "type": "split",
+   "top": {
+    "name": "The myth",
+    "tag": "WHAT PEOPLE ASSUME",
+    "desc": "You have to clear your mind and stop having thoughts.",
+    "quote": "“I can't stop thinking, so I'm doing it wrong.”"
+   },
+   "bottom": {
+    "name": "What it is",
+    "tag": "WHAT IT ACTUALLY IS",
+    "desc": "Noticing your thoughts, emotions and sensations without reacting to them.",
+    "quote": "“A thought. I notice it.”"
+   }
+  },
+  {
+   "type": "points",
+   "bg": "blend",
+   "heading": "When your mind *wanders*",
+   "items": [
+    {
+     "head": "Noticing counts",
+     "body": "Catching a drift is mindfulness too."
+    },
+    {
+     "head": "It's not a failure",
+     "body": "A wandering mind doesn't mean you're doing it wrong."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
