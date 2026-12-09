@@ -1,0 +1,46 @@
+{
+ "title": "Why \"calm down\" can make things worse: what lab studies found",
+ "description": "Ever been told to \"calm down\" when you were already upset, and it only made things worse? In a lab study, people who got dismissive replies during a stressful task had more negative feeling, a faster heart rate and more skin response than people who got validating replies 🌿\n\nIt was a lab task with healthy volunteers, so it's early evidence, not a rule for every conversation. What's the most unhelpful thing someone has said when you were upset? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #relationships #emotionregulation #psychology #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 112,
+   "headline": "Being told to *calm* *down* can make it *worse.*",
+   "sub": "What lab studies found about being brushed off."
+  },
+  {
+   "type": "points",
+   "bg": "blend",
+   "heading": "The experiment, in *plain* words",
+   "items": [
+    {
+     "head": "Same stressful task",
+     "body": "Everyone did it. Some heard validating replies, others heard dismissive ones."
+    },
+    {
+     "head": "Dismissed",
+     "body": "Negative feeling, heart rate and skin response were all significantly higher over time."
+    },
+    {
+     "head": "Validated",
+     "body": "The comparison group. Its readings were the lower ones."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "bg": "ember",
+   "number": "90",
+   "label": "healthy *volunteers* in a later study",
+   "detail": "They got dismissive feedback, validating feedback, or none. Dismissive feedback was linked to stronger emotional, physical and social threat responses.",
+   "note": "Lab tasks, not real conflicts. Validated and no-feedback groups did not differ significantly, which suggests much of the harm is from dismissing."
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
