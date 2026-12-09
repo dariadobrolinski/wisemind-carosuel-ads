@@ -1,0 +1,46 @@
+{
+ "title": "Everything feeling like too much? One small study on sleep and the emotional brain",
+ "description": "Ever notice how much bigger everything feels when you're running on no sleep? In one small brain-scan study, 26 healthy people viewed increasingly unpleasant images, and those kept awake about 35 hours had a stronger reaction in the amygdala, the brain's emotional alarm center, plus a weaker connection between it and prefrontal regions 🌿\n\nIt was a small lab study, so it's an early finding, not a diagnosis or an explanation for anyone's mental health. What's the one thing that makes everything feel louder for you when you're tired? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #sleep #emotionregulation #psychology #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 112,
+   "headline": "When everything feels *too* *much,* it may be worth asking how you *slept.*",
+   "sub": "A small brain-scan study."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "60%+",
+   "label": "*reported* more reactive emotional centers after about 35 hours awake",
+   "detail": "In a 2007 study, 26 healthy people were either kept awake or slept normally. Then everyone viewed 100 images in a brain scanner, starting neutral and getting more unpleasant.",
+   "note": "One small study. The 60% is from its press release, which gave no underlying numbers."
+  },
+  {
+   "type": "points",
+   "bg": "ember",
+   "heading": "What the scans *showed*",
+   "items": [
+    {
+     "head": "A louder alarm",
+     "body": "The amygdala, the brain's emotional alarm center, reacted more strongly to unpleasant images after sleep loss."
+    },
+    {
+     "head": "A weaker link",
+     "body": "Its connection to prefrontal areas was reduced when people hadn't slept."
+    },
+    {
+     "head": "The honest limit",
+     "body": "Small sample, and early days. It doesn't explain anyone's mental health."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
