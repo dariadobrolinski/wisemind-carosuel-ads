@@ -1,0 +1,57 @@
+{
+ "title": "Why avoiding what scares you feels so good, and why the fear sticks around",
+ "description": "Ever put something off and felt relief right away? Researchers describe avoidance as appealing because it eases anxiety in the short term, but it can keep anxiety going over time, because it can keep you from learning the situation was manageable. Not all avoiding is the same, though: a pause can serve a purpose, and the trouble is avoiding relatively safe situations that cost you something 🌿\n\nDoes this sound familiar? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #anxiety #psychology #DBT #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 112,
+   "headline": "That quick *relief* can be a *trap.*",
+   "sub": "Why avoiding feels so good."
+  },
+  {
+   "type": "points",
+   "bg": "blend",
+   "heading": "The anxiety *loop*",
+   "items": [
+    {
+     "head": "Something feels threatening",
+     "body": "So you steer around it."
+    },
+    {
+     "head": "Relief comes fast",
+     "body": "Avoiding lowers anxiety in the short term, which is why it's so appealing."
+    },
+    {
+     "head": "The fear can stick around",
+     "body": "Avoiding can keep you from learning the situation was manageable."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "bg": "ember",
+   "heading": "Avoiding isn't *all* bad",
+   "items": [
+    {
+     "head": "Sometimes it has a purpose",
+     "body": "One research review finds avoidance can be valuable, depending on what it's doing for you."
+    },
+    {
+     "head": "The problem case",
+     "body": "Avoiding relatively safe situations that end up costing you something."
+    },
+    {
+     "head": "When it's getting in the way",
+     "body": "A clinician is the route for anxiety that interferes with life."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
