@@ -1,0 +1,53 @@
+{
+ "title": "Looking calm isn't the same as feeling calm. Here's what lab studies found",
+ "description": "Ever smile and say \"I'm fine\" while your chest is racing? In lab studies, people who hid the visible signs of an emotion looked calmer, but the feeling didn't drop and their bodies often reacted more. People who changed how they saw the situation reported feeling less of it 🌿\n\nThese were lab tasks, mostly with students, and holding a feeling in can be useful in the moment, like at an interview. Are you a \"smile and say I'm fine\" person, or do your feelings show on your face? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #emotionregulation #psychology #DBT #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "ember",
+   "head_size": 112,
+   "headline": "You can look *fine* and still not feel *fine.*",
+   "sub": "Face and body don't always agree."
+  },
+  {
+   "type": "split",
+   "top": {
+    "name": "Hiding it",
+    "tag": "WHAT LAB STUDIES SAW",
+    "desc": "People who held back the visible signs of an emotion showed less on the outside, but the feeling didn't drop and their bodies often reacted more.",
+    "quote": "Looked calm. Felt the same."
+   },
+   "bottom": {
+    "name": "Seeing it differently",
+    "tag": "WHAT CHANGED THE FEELING",
+    "desc": "People who changed how they viewed the situation reported feeling less of the emotion itself.",
+    "quote": "Felt less of it."
+   }
+  },
+  {
+   "type": "points",
+   "bg": "dawn",
+   "heading": "The *white bear* effect",
+   "items": [
+    {
+     "head": "The classic experiment",
+     "body": "Told not to think of a white bear, people reported thinking of it more afterward."
+    },
+    {
+     "head": "The honest limit",
+     "body": "Lab tasks, mostly with students, and some of this research is still debated."
+    },
+    {
+     "head": "Context counts",
+     "body": "Keeping composure at an interview or a funeral can be useful."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
