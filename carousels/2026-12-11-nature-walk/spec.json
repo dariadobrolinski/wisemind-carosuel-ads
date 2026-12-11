@@ -1,0 +1,15 @@
+{
+ "title": "Does where you walk change what happens in your brain? One small study looked",
+ "description": "Does a walk in nature do something different from a walk by a busy road? 🌿 In a small 2015 study (Bratman et al., PNAS), 38 healthy adults were randomly assigned a 90-minute walk, either through grassland with oak trees or along a busy four-lane road. Both routes were 5.3 km. Afterward, blood flow in a brain area linked to dwelling on negative thoughts fell after the nature walk and didn't change after the road walk.\n\nSelf-rated rumination dipped slightly in the nature group only, but the difference between the groups wasn't statistically significant, so it could be chance. The nature route also had more elevation, and this was one small study of healthy adults. Where you walk might matter in ways researchers are still working out, and one study can't say more than that.\n\nWhere do you go when your head is too loud? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #psychology #emotionregulation #DBT #WiseMind",
+ "slides": [
+  {"type":"hook","bg":"dawn","head_size":108,"headline":"Does *where* you walk change what happens in your *brain?*","sub":"One small study took a look."},
+  {"type":"split",
+   "top":{"name":"Oak grassland","tag":"90 MINUTES, 5.3 KM","desc":"Afterward, blood flow fell in a brain area linked to dwelling on negative thoughts.","quote":"Less blood flow there."},
+   "bottom":{"name":"Busy four-lane road","tag":"90 MINUTES, 5.3 KM","desc":"Afterward, that area looked the same.","quote":"No change there."}},
+  {"type":"points","bg":"blend","heading":"The *honest* fine print","items":[
+   {"head":"Who","body":"38 healthy adults, randomly assigned to one walk (Bratman et al., 2015)."},
+   {"head":"What they said","body":"Self-rated rumination dipped slightly in the nature group only, but the gap between groups wasn't statistically significant, so it could be chance."},
+   {"head":"The limits","body":"One small study of healthy adults, not tested in people with depression. The nature route also had more elevation."}]},
+  {"type":"cta","heading":"Find your *Wise Mind*","text":"Short, guided DBT lessons you can do in minutes a day.","footnote":"WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."}
+ ]
+}
