@@ -18,3 +18,4 @@
 - 2026-12-10: hiding feelings / looking calm isn't feeling calm (Gross 1998; Wegner 1987; topic 11). Scheduled for 1:00 PM ET.
 - 2026-12-10: avoidance feels like relief and keeps anxiety going (topic 25; neurobehavioral review PMC8938494, PMC5879019). Scheduled for 7:00 PM ET.
 - 2026-12-11: nature walk and rumination (Bratman et al. 2015; topic 17). Scheduled for 1:00 PM ET.
+- 2026-12-11: validation is not agreement (topic 07; Linehan-based DBT definition). Scheduled for 7:00 PM ET.

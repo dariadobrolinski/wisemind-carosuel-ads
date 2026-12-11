@@ -1,0 +1,57 @@
+{
+ "title": "Validation isn't agreement: you can understand someone and still disagree",
+ "description": "Ever held back from comforting someone because you didn't want them to think you agreed? In DBT, validation means showing that someone's feelings or experience make sense. It doesn't require agreement, and you can validate and still disagree. It can be pointed at yourself too 🌿\n\nWhich is harder for you: validating someone else, or yourself? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #DBTskills #relationships #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 96,
+   "headline": "Comforting someone isn't the same as *agreeing* with them.",
+   "sub": "In DBT, validation and agreement are two different things."
+  },
+  {
+   "type": "points",
+   "bg": "blend",
+   "heading": "Validation is *not*",
+   "items": [
+    {
+     "head": "Agreeing",
+     "body": "You can validate and still disagree."
+    },
+    {
+     "head": "Fixing it",
+     "body": "Validation shows something makes sense. It doesn't try to solve it."
+    },
+    {
+     "head": "“At least…”",
+     "body": "A silver lining isn't the same as saying it makes sense."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "bg": "ember",
+   "heading": "Validation *is*",
+   "items": [
+    {
+     "head": "“That makes sense”",
+     "body": "Showing that someone's feelings or experience are understandable."
+    },
+    {
+     "head": "Pointed at yourself",
+     "body": "Validation can be directed at your own feelings and experience too."
+    },
+    {
+     "head": "Only the valid",
+     "body": "Validating something harmful or untrue isn't the goal."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
