@@ -41,7 +41,7 @@ Updated 2026-12-03: topics 09-26 added with full study details (sample sizes, nu
 | 25-avoidance-keeps-anxiety-going | Why avoiding what scares you feels like relief and keeps the fear alive | Anxiety / How it works | Strong as a concept; needs careful framing | Medium (Distress Tolerance: ACCEPTS separates planned pauses from avoidance; don't contradict) |
 | 26-motivation-follows-action | Waiting to feel motivated? Research on 'action first' for low mood | Low mood / How it works | Strong for clinician-delivered behavioral activation; not a self-help claim | HIGH (Emotion Regulation: Build Mastery lesson and takeaway; use the research angle only) |
 
-Order hints (performance review, 2026-12-11): none. No pillar is supported as better or worse with 10 mature posts; keep alternating pillars as in the rules above. Weak, low-confidence lean only (STYLE_NOTES section 12): saveable cheat-sheet or 'try this wording' formats have produced the most saves. Re-check after more posts mature.
+Order hints (performance review, 2026-12-12): none. No pillar is supported as better or worse with 12 mature posts; keep alternating pillars as in the rules above. Weak, low-confidence lean only (STYLE_NOTES section 12): saveable cheat-sheet or 'try this wording' formats have produced the most saves. The recent low views affect all pillars and both slots alike, so do not rest any pillar because of them. Re-check after more posts mature.
 
 Daria can strike any topic by deleting its file or telling me.
 
