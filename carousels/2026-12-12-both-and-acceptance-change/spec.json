@@ -1,0 +1,53 @@
+{
+ "title": "Accept yourself and want to change? DBT says you can do both",
+ "description": "Accepting yourself and wanting to change might seem like opposites. 🌿 DBT says you can hold both. The \"D\" in DBT stands for dialectics: the idea that two seemingly opposite things can be true at the same time. Linehan found that an approach focused only on change felt invalidating, and acceptance alone wasn't enough, so DBT combines the two.\n\nWhich one is louder for you right now, acceptance or change? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #DBTskills #selfacceptance #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 108,
+   "headline": "You can *accept* yourself and still want to *change.*",
+   "sub": "That's dialectics, the D in DBT."
+  },
+  {
+   "type": "split",
+   "top": {
+    "name": "Acceptance",
+    "tag": "AS YOU ARE",
+    "desc": "Accepting yourself as you are.",
+    "quote": "An example thought: I'm worn out, and that's allowed."
+   },
+   "bottom": {
+    "name": "Change",
+    "tag": "WORKING TOWARD",
+    "desc": "Working to be different.",
+    "quote": "An example thought: I want next month to look different."
+   }
+  },
+  {
+   "type": "points",
+   "bg": "blend",
+   "heading": "Why DBT holds *both*",
+   "items": [
+    {
+     "head": "The D in DBT",
+     "body": "Dialectics: two seemingly opposite things can be true at the same time."
+    },
+    {
+     "head": "Change alone",
+     "body": "Linehan found an approach focused only on change felt invalidating."
+    },
+    {
+     "head": "Acceptance alone",
+     "body": "It wasn't enough either, so DBT combines the two."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}

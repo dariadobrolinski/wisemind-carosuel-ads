@@ -20,3 +20,4 @@
 - 2026-12-11: nature walk and rumination (Bratman et al. 2015; topic 17). Scheduled for 1:00 PM ET.
 - 2026-12-11: validation is not agreement (topic 07; Linehan-based DBT definition). Scheduled for 7:00 PM ET.
 - 2026-12-12: procrastination is a feelings problem (topic 18; Sirois & Pychyl 2013). Scheduled for 1:00 PM ET.
+- 2026-12-12: both/and, acceptance and change (topic 08; Linehan-based DBT dialectics). Scheduled for 7:00 PM ET.
