@@ -1,0 +1,53 @@
+{
+ "title": "You're probably not lazy. Researchers see procrastination as a feelings problem",
+ "description": "That thing you keep putting off might not be about time at all. 🌿 Researchers describe procrastination as a way of coping with the hard feelings some tasks stir up, like boredom, anxiety, insecurity, frustration, resentment and self-doubt, rather than simply laziness or poor time management. Sirois & Pychyl (2013) frame it as short-term mood repair taking priority over longer-term goals.\n\nA few honest limits: not every delay is emotional (unclear tasks and overload play a part too), and links between procrastination and anxiety or depression are associations, not proof that one causes the other.\n\nWhat feeling is hiding behind the thing you keep putting off? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #procrastination #emotionregulation #DBT #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 108,
+   "headline": "You're not *lazy.* You're avoiding a *feeling.*",
+   "sub": "That's how researchers describe procrastination."
+  },
+  {
+   "type": "split",
+   "top": {
+    "name": "The story we tell",
+    "tag": "THE USUAL EXPLANATION",
+    "desc": "Laziness, or bad time management.",
+    "quote": "An example thought: I'm just lazy."
+   },
+   "bottom": {
+    "name": "What research says",
+    "tag": "A WAY OF COPING",
+    "desc": "Some tasks stir up hard feelings. Putting them off is one way to cope.",
+    "quote": "In other words: it may be the feeling, not the task."
+   }
+  },
+  {
+   "type": "points",
+   "bg": "blend",
+   "heading": "What the *researchers* describe",
+   "items": [
+    {
+     "head": "Feelings a task can trigger",
+     "body": "Boredom, anxiety, insecurity, frustration, resentment and self-doubt."
+    },
+    {
+     "head": "What delay buys",
+     "body": "Short-term mood repair over longer-term goals (Sirois & Pychyl, 2013)."
+    },
+    {
+     "head": "The fine print",
+     "body": "Not every delay is emotional, and links to anxiety and depression are associations, not proof of cause."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
