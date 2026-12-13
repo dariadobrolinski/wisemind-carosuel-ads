@@ -1,0 +1,53 @@
+{
+ "title": "Is DBT only for borderline personality disorder? Where it started and where it went",
+ "description": "Think DBT is only for borderline personality disorder (BPD)? 🌿 It began there: in the 1980s Marsha Linehan developed it for people with suicidal thoughts, often with BPD. Since then DBT skills have been used and studied more widely. The evidence is strongest for BPD and promising, but less established, elsewhere.\n\nDid you think DBT was only for BPD? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #DBTskills #emotionregulation #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 108,
+   "headline": "Is DBT only for *one* diagnosis? *Not* quite.",
+   "sub": "Where it started, and where it went."
+  },
+  {
+   "type": "split",
+   "top": {
+    "name": "What you've heard",
+    "tag": "THE MYTH",
+    "desc": "DBT is only for borderline personality disorder (BPD).",
+    "quote": "That's not the whole story."
+   },
+   "bottom": {
+    "name": "Where it began",
+    "tag": "THE 1980S",
+    "desc": "Linehan developed DBT for people with suicidal thoughts, often with BPD.",
+    "quote": "Studied more widely since."
+   }
+  },
+  {
+   "type": "points",
+   "bg": "blend",
+   "heading": "Where it's *gone* since",
+   "items": [
+    {
+     "head": "Studied more widely",
+     "body": "Some studies have looked at DBT skills for substance use and for depression in older adults, among other areas."
+    },
+    {
+     "head": "How strong the evidence is",
+     "body": "Strongest for BPD. Elsewhere it's promising, but less established."
+    },
+    {
+     "head": "What the skills are for",
+     "body": "Handling strong emotions: mindfulness, distress tolerance, emotion regulation and relationships."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
