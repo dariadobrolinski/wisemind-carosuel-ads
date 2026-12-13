@@ -1,0 +1,46 @@
+{
+ "title": "Naming an emotion was linked with a quieter amygdala in one small brain study",
+ "description": "Curious what happens in the brain when we put an emotion into words? 🌿 In a 2007 UCLA brain-scan study (Lieberman et al.), 30 people looked at photos of emotional faces. Picking the word for the emotion was linked with a quieter amygdala, a brain area involved in alarm responses, compared with another task. Matching a name to the face wasn't.\n\nHonest limits: one small lab study with still photos of other people's faces, and the researchers said the effects were likely modest.\n\nWhat feeling would you put a word to today? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #emotionregulation #DBT #psychology #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 104,
+   "headline": "Naming an emotion was linked with a *quieter* *alarm.*",
+   "sub": "In one small brain-scan study."
+  },
+  {
+   "type": "stat",
+   "bg": "blend",
+   "number": "30",
+   "label": "people, *fMRI* scans",
+   "detail": "They looked at photos of emotional faces. Picking the emotion word that matched (angry or fearful?) was linked with a quieter amygdala, a brain area involved in alarm responses. Picking a name (Harry or Sally?) was not.",
+   "note": "A small lab study at UCLA, 2007."
+  },
+  {
+   "type": "points",
+   "bg": "dawn",
+   "heading": "The *fine print*",
+   "items": [
+    {
+     "head": "What was seen",
+     "body": "Less amygdala activity, and more in the right ventrolateral prefrontal cortex."
+    },
+    {
+     "head": "How big",
+     "body": "The researchers said the effects were likely modest."
+    },
+    {
+     "head": "What it didn't test",
+     "body": "Naming your own feelings, real conversations, journaling or therapy. One study, not proof."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
