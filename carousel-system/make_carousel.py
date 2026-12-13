@@ -93,9 +93,40 @@ WARM = {
 }
 
 
-def bg_warm(variant="dawn", seed=7):
-    blobs = [(cx * W, cy * H, r * H, col, op) for cx, cy, r, col, op in WARM[variant]]
+WARM.update({
+    # added 2026-12-13 for variety (same brand colours, different compositions)
+    "sunrise": [(0.50, -0.05, 0.80, "#F7C9A2", 1.0), (0.00, 1.00, 0.62, "#EBC9BC", 1.0), (1.00, 0.70, 0.52, "#F3C3D3", 0.9)],
+    "rose":    [(0.00, 0.30, 0.78, "#F3C3D3", 1.0), (1.00, 1.00, 0.64, "#F7C9A2", 1.0), (0.95, 0.05, 0.50, "#D9C8F0", 0.9)],
+    "lilac":   [(0.50, 0.00, 0.78, "#D9C8F0", 1.0), (0.00, 1.00, 0.60, "#F3C3D3", 0.95), (1.00, 0.80, 0.55, "#BED6F2", 0.8)],
+    "peach":   [(0.00, 0.00, 0.72, "#F7C9A2", 1.0), (1.00, 0.50, 0.55, "#EBC9BC", 1.0), (0.40, 1.02, 0.62, "#F7C9A2", 0.9), (1.00, 1.00, 0.40, "#F3C3D3", 0.8)],
+    "dusk":    [(0.50, 1.05, 0.85, "#D9C8F0", 1.0), (0.05, 0.50, 0.55, "#F3C3D3", 0.95), (0.95, 0.10, 0.55, "#F7C9A2", 0.95)],
+    "mist":    [(0.10, 0.20, 0.70, "#BED6F2", 0.9), (0.95, 0.55, 0.62, "#D9C8F0", 0.95), (0.30, 1.02, 0.62, "#EBC9BC", 0.95)],
+})
+
+# A theme picks the background composition for each slide kind, so one post feels cohesive
+# and different posts look different. Set "theme" (and optionally "flip": true) in the spec.
+THEMES = {
+    "classic": {"hook": "dawn",    "split": "split",   "points": "ember",   "stat": "blend",   "venn": "blend",   "cta": "dawn"},
+    "sunrise": {"hook": "sunrise", "split": "peach",   "points": "sunrise", "stat": "rose",    "venn": "sunrise", "cta": "sunrise"},
+    "rose":    {"hook": "rose",    "split": "rose",    "points": "peach",   "stat": "rose",    "venn": "rose",    "cta": "rose"},
+    "lilac":   {"hook": "lilac",   "split": "lilac",   "points": "dusk",    "stat": "lilac",   "venn": "lilac",   "cta": "lilac"},
+    "peach":   {"hook": "peach",   "split": "peach",   "points": "ember",   "stat": "sunrise", "venn": "peach",   "cta": "peach"},
+    "dusk":    {"hook": "dusk",    "split": "dusk",    "points": "dusk",    "stat": "blend",   "venn": "dusk",    "cta": "dusk"},
+    "mist":    {"hook": "mist",    "split": "mist",    "points": "cool",    "stat": "mist",    "venn": "mist",    "cta": "mist"},
+}
+_CTX = {"theme": "classic", "flip": False}
+
+
+def bg_warm(variant="dawn", seed=7, flip=None):
+    flip = _CTX["flip"] if flip is None else flip
+    blobs = [((1 - cx if flip else cx) * W, cy * H, r * H, col, op) for cx, cy, r, col, op in WARM[variant]]
     return _blooms(CREAM_GRAIN, blobs, seed=seed, grain=0.24)
+
+
+def themed_bg(kind, s, default_seed):
+    """Per-slide "bg" in the spec wins; otherwise the spec's theme decides."""
+    variant = s.get("bg") or THEMES[_CTX["theme"]][kind]
+    return bg_warm(variant, seed=s.get("seed", default_seed))
 
 
 # ---------- drawing helpers ----------
@@ -211,16 +242,19 @@ def rich_height(draw, text, font, max_w, line_h):
 
 
 def slide_hook(s, ctx, i, n):
-    img = bg_warm(s.get("bg", "dawn"), seed=3)
+    img = themed_bg("hook", s, 3)
     d = ImageDraw.Draw(img)
     f_head = lexend(500, s.get("head_size", 124))
     lh = int(s.get("head_size", 124) * 1.21)
     max_w = W - 2 * 80
     hh = rich_height(d, s["headline"], f_head, max_w, lh)
+    # layout: "center" (default) or "left" (left-aligned editorial look, same vertical centering)
+    left = s.get("layout") == "left"
+    al = "left" if left else "center"
     y = (H - hh) // 2 - 50 + s.get("y_shift", 0)
-    y = rich_block(d, 80, y, s["headline"], f_head, CHARCOAL, s.get("accent", BERRY), max_w, lh)
+    y = rich_block(d, 80, y, s["headline"], f_head, CHARCOAL, s.get("accent", BERRY), max_w, lh, align=al)
     if s.get("sub"):
-        text_block(d, MARGIN, y + 36, s["sub"], lexend(400, 48), SECONDARY, W - 2 * MARGIN, 66, "center")
+        text_block(d, 80 if left else MARGIN, y + 36, s["sub"], lexend(400, 48), SECONDARY, max_w if left else W - 2 * MARGIN, 66, al)
     if s.get("swipe"):
         f = lexend(600, 36)
         tw = d.textlength(s["swipe"], font=f)
@@ -230,7 +264,7 @@ def slide_hook(s, ctx, i, n):
 
 
 def slide_split(s, ctx, i, n):
-    img = bg_warm("split", seed=21)
+    img = themed_bg("split", s, 21)
     d = ImageDraw.Draw(img)
     max_w = W - 2 * MARGIN
     f_name, f_tag, f_desc, f_quote = lexend(500, 90), lexend(600, 34), lexend(400, 44), lexend(500, 52)
@@ -269,7 +303,7 @@ def venn(img, cxl, cxr, cy, r):
 
 
 def slide_venn(s, ctx, i, n):
-    img = bg_warm("blend", seed=31)
+    img = themed_bg("venn", s, 31)
     r = 265
     cxl, cxr = 400, 680
     f_head, f_sub = lexend(500, 94), lexend(400, 46)
@@ -291,7 +325,7 @@ def slide_venn(s, ctx, i, n):
 
 
 def slide_cta(s, ctx, i, n):
-    img = bg_warm("dawn", seed=17)
+    img = themed_bg("cta", s, 17)
     d = ImageDraw.Draw(img)
     max_w = W - 2 * MARGIN
     f_head, f_body = lexend(500, 80), lexend(400, 44)
@@ -320,7 +354,7 @@ def slide_cta(s, ctx, i, n):
 
 def slide_stat(s, ctx, i, n):
     """One big number (or short figure), a label, a detail line and an optional honest-limit note. Open layout, centered."""
-    img = bg_warm(s.get("bg", "blend"), seed=s.get("seed", 41))
+    img = themed_bg("stat", s, 41)
     d = ImageDraw.Draw(img)
     max_w = W - 2 * MARGIN
     f_num = lexend(600, s.get("num_size", 250))
@@ -344,7 +378,7 @@ def slide_stat(s, ctx, i, n):
 
 def slide_points(s, ctx, i, n):
     """A heading and 2-3 short points (bold coloured lead-in, one plain line each). Open layout, centered."""
-    img = bg_warm(s.get("bg", "ember"), seed=s.get("seed", 55))
+    img = themed_bg("points", s, 55)
     d = ImageDraw.Draw(img)
     max_w = W - 2 * MARGIN
     f_head, f_lead, f_body = lexend(500, 84), lexend(600, 58), lexend(400, 44)
@@ -372,6 +406,9 @@ def main():
     spec = json.loads(Path(spec_path).read_text())
     out_dir.mkdir(parents=True, exist_ok=True)
     ctx = {"module": spec.get("module", "mindfulness"), "skill": spec.get("skill", ""), "logo": logo, "cta": cta}
+    _CTX["theme"] = spec.get("theme", "classic")
+    _CTX["flip"] = bool(spec.get("flip", False))
+    assert _CTX["theme"] in THEMES, f"unknown theme {_CTX['theme']}; choose from {list(THEMES)}"
     slides = spec["slides"]
     for i, s in enumerate(slides, 1):
         img = BUILDERS[s["type"]](s, ctx, i, len(slides))
