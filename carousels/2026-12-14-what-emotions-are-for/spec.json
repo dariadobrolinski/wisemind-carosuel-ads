@@ -1,0 +1,53 @@
+{
+ "title": "That feeling you wish would go away? In DBT, emotions have three jobs",
+ "description": "Ever wished a feeling would just disappear? In DBT skills training, emotions aren't treated as pure noise. They have jobs: they push you toward action, they tell other people something, and they tell you something about a situation. A feeling is one piece of information, not a verdict 🌿\n\nWhich feeling do you most wish would go away? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #emotionregulation #emotions #WiseMind",
+ "theme": "rose",
+ "flip": true,
+ "slides": [
+  {
+   "type": "hook",
+   "layout": "left",
+   "head_size": 104,
+   "headline": "That feeling you wish would *go* *away?* It may be *telling* you something.",
+   "sub": "In DBT, emotions have jobs."
+  },
+  {
+   "type": "points",
+   "heading": "Emotions have three *jobs*",
+   "items": [
+    {
+     "head": "They push you to act",
+     "body": "Emotions motivate and prepare you for action, and can save time when there's no time to think."
+    },
+    {
+     "head": "They tell other people",
+     "body": "Others read your emotions and respond, whether you mean to show them or not."
+    },
+    {
+     "head": "They tell you",
+     "body": "A reaction can give you important information about a situation."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "heading": "Information, not a *verdict*",
+   "items": [
+    {
+     "head": "Sometimes self-validating",
+     "body": "A gut feeling can turn out to be right. Some DBT materials call this self-validating."
+    },
+    {
+     "head": "Not always accurate",
+     "body": "A feeling can also be off. It's one piece of information, not the whole picture."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
