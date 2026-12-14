@@ -1,0 +1,45 @@
+{
+ "title": "Does 5 minutes of breathing beat meditation? One small trial's answer: barely",
+ "description": "Breathing exercises get a lot of hype. So researchers compared three breathing exercises with mindfulness meditation, 5 minutes a day for four weeks 🌿\n\nAnxiety fell in all groups, including meditation, with no significant difference between them. Mood rose a little more in the cyclic sighing group (an exhale-focused breathing exercise). It was one small trial, mostly with students, so the honest takeaway is \"promising, not magic.\"\n\nHave you tried breathing exercises for stress? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #stress #breathwork #mindfulness #WiseMind",
+ "theme": "sunrise",
+ "flip": false,
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 108,
+   "headline": "Does *breathwork* actually calm you down?",
+   "sub": "One trial put it to the test."
+  },
+  {
+   "type": "stat",
+   "number": "108",
+   "label": "adults tried *5 minutes* a day for 4 weeks",
+   "detail": "Some did one of three breathing exercises. Some did mindfulness meditation. Everyone tracked their mood and anxiety.",
+   "note": "One small trial, mostly students."
+  },
+  {
+   "type": "points",
+   "heading": "What *changed*",
+   "items": [
+    {
+     "head": "Mood",
+     "body": "Rose a little more with cyclic sighing than with meditation, about +1.9 vs +1.2 on a 10-50 scale. A small gap."
+    },
+    {
+     "head": "Anxiety",
+     "body": "Fell in every group, with no significant difference between them."
+    },
+    {
+     "head": "Heart rate and sleep",
+     "body": "No changes in resting heart rate, heart rate variability or sleep measures."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}

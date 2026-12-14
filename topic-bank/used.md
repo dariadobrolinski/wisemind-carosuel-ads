@@ -24,3 +24,4 @@
 - 2026-12-13: naming feelings / affect labeling (Lieberman et al. 2007; topic 05). Scheduled for 1:00 PM ET.
 - 2026-12-13: myth: DBT is only for BPD (topic 03; Linehan origin, PMC2963469). Scheduled for 7:00 PM ET.
 - 2026-12-14: what emotions are for / three jobs of emotions (topic 02; Linehan DBT Skills Training Handouts, Emotion Regulation Handout 3). Scheduled for 1:00 PM ET.
+- 2026-12-14: breathing hype vs one trial (Balban et al. 2023; topic 24). Scheduled for 7:00 PM ET.
