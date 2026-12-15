@@ -1,0 +1,45 @@
+{
+  "title": "Waiting to feel motivated? What behavioral activation research says about acting first",
+  "description": "Ever put something off until you \"feel like it\"? 🌿\n\nBehavioral activation, a therapy for depression, is built on the idea that waiting to feel like it can keep you stuck when mood is low. In a 1996 trial of therapist-delivered therapy, the behavioral activation part did about as well as the full cognitive therapy package, as reported in later reviews. Those were programs run by therapists for people with depression, so it's not a promise for everyone.\n\nWhat's one thing you've been waiting to feel ready for? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It isn't behavioral activation therapy and can't diagnose or replace a clinician. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #motivation #lowmood #DBT #WiseMind",
+  "theme": "lilac",
+  "flip": false,
+  "slides": [
+    {
+      "type": "hook",
+      "head_size": 100,
+      "headline": "You don't have to *feel* *like* *it* first.",
+      "sub": "A principle from behavioral activation, a therapy for depression."
+    },
+    {
+      "type": "stat",
+      "number": "151",
+      "label": "participants in one *1996* depression trial",
+      "detail": "Researchers split cognitive therapy into parts. The behavioral activation part on its own did about as well as the whole package, as reported in later reviews.",
+      "note": "Therapist-delivered, for people with depression. Not a self-help result."
+    },
+    {
+      "type": "points",
+      "heading": "The idea behind *behavioral activation*",
+      "items": [
+        {
+          "head": "What it looks at",
+          "body": "Withdrawing from daily activities, which often goes with depression."
+        },
+        {
+          "head": "The principle",
+          "body": "Brief behavioral activation tells people to act with the expectation that motivation will follow."
+        },
+        {
+          "head": "The research",
+          "body": "A meta-analysis of 22 randomized trials found it effective for depression, in therapist-delivered programs."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Find your *Wise Mind*",
+      "text": "Short, guided DBT lessons you can do in minutes a day.",
+      "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+    }
+  ]
+}
