@@ -1,0 +1,56 @@
+{
+ "title": "Accepting it doesn't mean you're okay with it: what radical acceptance means in DBT",
+ "description": "Ever heard \"radical acceptance\" and thought it meant putting up with things? That's a common misreading. In DBT skills handouts, acceptance means seeing reality for what it is, even if you don't like it. It isn't approval, and it doesn't mean you can't work to change things 🌿\n\nWhat's something you've been fighting that you can't change? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #DBTskills #radicalacceptance #WiseMind",
+ "theme": "dusk",
+ "flip": true,
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 108,
+   "headline": "Accepting it isn't *approving* it.",
+   "sub": "Radical acceptance is often misread."
+  },
+  {
+   "type": "points",
+   "heading": "Acceptance is *not*",
+   "items": [
+    {
+     "head": "Approval",
+     "body": "You can accept that something is true without liking it or agreeing with it."
+    },
+    {
+     "head": "Giving up",
+     "body": "You can accept it and still work to change things."
+    },
+    {
+     "head": "Pretending to feel fine",
+     "body": "Seeing reality as it is doesn't ask you to feel good about it."
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "heading": "What it *is*",
+   "items": [
+    {
+     "head": "What “radical” means",
+     "body": "Complete: mind, heart and body."
+    },
+    {
+     "head": "A starting point",
+     "body": "Linehan's handout says rejecting reality doesn't change it, and changing reality starts with accepting it."
+    },
+    {
+     "head": "Never means tolerating harm",
+     "body": "Accepting that something is happening never means you have to stay in a harmful situation."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
