@@ -1,0 +1,46 @@
+{
+ "title": "Writing about stress: what 146 studies found (a small effect)",
+ "description": "Ever heard that writing out your stress works wonders? 🌿 Here's what the research says: the famous 1988 study had 50 students write for 20 minutes a day on 4 days. The group writing about their worst experiences felt worse right after. A later review of 146 studies found a small average effect that showed up on some outcomes and not others.\n\nWhat do you do with a feeling that's too big to hold in your head? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #psychologyfacts #emotionregulation #DBT #WiseMind",
+ "theme": "rose",
+ "flip": true,
+ "slides": [
+  {
+   "type": "hook",
+   "layout": "left",
+   "head_size": 108,
+   "headline": "Writing about stress? The effect is *small.*",
+   "sub": "Here's what 146 studies found."
+  },
+  {
+   "type": "points",
+   "heading": "The famous study was *small*",
+   "items": [
+    {
+     "head": "Who",
+     "body": "50 healthy students, in 1988."
+    },
+    {
+     "head": "What",
+     "body": "20 minutes a day for 4 days, writing about their worst experiences or about daily topics."
+    },
+    {
+     "head": "Result",
+     "body": "The group writing about their worst experiences made fewer health-center visits, but felt worse right after. At 3 months, they reported being happier."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "number": "146",
+   "label": "studies later found a *small* average effect",
+   "detail": "Almost 11,000 people in total. The average effect was r = .075, which the author calls small. Tiny gains on psychological health measures; none found for health behaviors or posttraumatic stress symptoms.",
+   "note": "A 2006 review. Research findings, not a treatment. Writing can feel worse right after."
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
