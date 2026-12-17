@@ -2,7 +2,7 @@
 
 Researched, sourced topics for the daily WiseMind carousel run. The run may only use claims written in the topic file and must not research live. Every topic file has: the useful insight (why it is specific, not generic), numbered claims with sources and confidence, limits and honest framing, slide-ready specifics, and a don't-say list.
 
-Updated 2026-12-03: topics 09-26 added with full study details (sample sizes, numbers, limits) read from the sources. Topics 05 and 06 were enriched with verified numbers. Topics 01-04, 07 and 08 are definition or concept topics and are lighter on numbers.
+Updated 2026-12-03: topics 09-26 added with full study details (sample sizes, numbers, limits) read from the sources. Topics 05 and 06 were enriched with verified numbers. Topics 27-36 added 2026-12-17 (topic bank had run out; each file lists what was and was not verified, and some claims are medium confidence, so use only high-confidence claims where possible). Topics 01-04, 07 and 08 are definition or concept topics and are lighter on numbers.
 
 ## How the run should pick
 1. Skip anything listed in `used.md`.
@@ -40,6 +40,16 @@ Updated 2026-12-03: topics 09-26 added with full study details (sample sizes, nu
 | 24-breathing-hype-vs-trial | Breathing exercises: the hype vs what one trial found | Anxiety / Honest evidence | Small (108 adults, 4 weeks, mostly students, exploratory) | Medium (Distress Tolerance TIPP includes paced breathing; do not describe breathing steps) |
 | 25-avoidance-keeps-anxiety-going | Why avoiding what scares you feels like relief and keeps the fear alive | Anxiety / How it works | Strong as a concept; needs careful framing | Medium (Distress Tolerance: ACCEPTS separates planned pauses from avoidance; don't contradict) |
 | 26-motivation-follows-action | Waiting to feel motivated? Research on 'action first' for low mood | Low mood / How it works | Strong for clinician-delivered behavioral activation; not a self-help claim | HIGH (Emotion Regulation: Build Mastery lesson and takeaway; use the research angle only) |
+| 27-expressive-writing | Writing about stress for 15-20 minutes: what 146 studies found (a small effect) | Emotions / Honest evidence | Small but fairly consistent average effect (2006 meta-analysis); original studies small | Medium (journaling; research angle only) |
+| 28-accepting-negative-emotions | Not fighting your feelings: what three studies found about accepting them | Emotions / Science (acceptance) | Small-moderate (three studies, correlational, non-clinical) | Medium (Radical Acceptance / Mindfulness; research angle only) |
+| 29-talking-to-strangers | We expect talking to a stranger to go badly; commuters found it didn't | Relationships / Social worry | Moderate (nine experiments, self-report) | Low (never tell people to approach strangers) |
+| 30-giving-and-mood | Does spending on others lift mood? What the studies actually found | Relationships / Science | Moderate to mixed (2022 replication shaky) | Low |
+| 31-awe-walks | A weekly 15-minute 'awe walk' shifted older adults' emotions in a small study | Emotions / Science | Small (52 adults aged 60-90; no change in anxiety or depression) | Low-medium |
+| 32-gratitude-honest-evidence | Gratitude journaling: modest, not magic | Emotions / Honest evidence | Mixed (promising early studies, small pooled effects; Davis 2016 numbers medium confidence) | MEDIUM-HIGH (Gratitude quick tool; research angle only) |
+| 33-emotional-granularity | Do specific feeling words matter? (emotion differentiation) | Emotions / Science | Moderate, mostly correlational | Medium (distinct from topic 05) |
+| 34-rumination-vs-distraction | Stuck replaying it? Rumination vs distraction research | Emotions / Science | Moderate (short lab experiments; secondary summaries for some claims) | Medium-high (Distress Tolerance distraction; research angle only) |
+| 35-biosocial-theory | Why some feelings hit harder: DBT's biosocial theory | DBT concepts | Theory with partial support; never blame families | Medium-low |
+| 36-uncertainty-and-anxiety | Why not knowing feels so hard: uncertainty and anxiety | Anxiety / How it works | Medium (reviews, correlational) | Medium |
 
 Order hints (performance review, 2026-12-16): none. No pillar is supported as better or worse with 20 mature posts (emotions/science median 596 vs relationships 295, ranges overlap, other pillars under 3 posts); keep alternating pillars as in the rules above. Weak, low-confidence lean only (STYLE_NOTES section 12): saveable cheat-sheet, 'try this wording' and relatable everyday-reframe formats have produced the most saves. Do not rest any pillar. Re-check as posts mature.
 
