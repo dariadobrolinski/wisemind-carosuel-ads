@@ -1,0 +1,16 @@
+{
+ "title": "Expected an awkward conversation? What commuter studies found about our forecasts",
+ "description": "Ever braced for a conversation to go badly, and it went fine? 🌿 In commuter studies, people asked to forecast it predicted that chatting with a stranger would be less pleasant than sitting alone. The commuters who were actually asked to talk rated their ride as more positive than commuters asked to keep to themselves. The gap between the forecast and the real thing was the finding.\n\nWhen did a conversation go better than you expected? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #psychologyfacts #socialskills #DBT #WiseMind",
+ "theme": "sunrise",
+ "flip": false,
+ "slides": [
+  {"type": "hook", "head_size": 108, "headline": "You predicted it'd be *awkward.* Then it *wasn't.*", "sub": "In commuter studies, forecasts of chatting with a stranger were harsher than the ride itself."},
+  {"type": "points", "heading": "Forecast vs *reality*", "items": [
+    {"head": "The forecast", "body": "Commuters asked to predict guessed that talking would be less pleasant than sitting alone."},
+    {"head": "The ride", "body": "97 train commuters were assigned to talk, stay quiet, or commute as usual. Talkers rated it more positive than those who stayed quiet."},
+    {"head": "Same direction", "body": "Bus (75 people) and taxi (93 people) studies pointed the same way."}
+  ]},
+  {"type": "stat", "number": "45%", "label": "is the share of commuters people *predicted* would be willing to talk", "detail": "People rated their own interest in talking higher than they thought other commuters' interest would be. The authors suggest this may be why.", "note": "Field studies with self-reported ratings, not advice to approach anyone."},
+  {"type": "cta", "heading": "Find your *Wise Mind*", "text": "Short, guided DBT lessons you can do in minutes a day.", "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."}
+ ]
+}

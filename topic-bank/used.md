@@ -27,3 +27,4 @@
 - 2026-12-14: breathing hype vs one trial (Balban et al. 2023; topic 24). Scheduled for 7:00 PM ET.
 - 2026-12-15: motivation follows action / behavioral activation research (topic 26; Jacobson et al. 1996 via Lorenzo-Luaces & Dobson 2019; PMC5690572). Scheduled for 1:00 PM ET.
 - 2026-12-15: radical acceptance is not approval (topic 22; Linehan DBT handouts; myth-bust). Scheduled for 7:00 PM ET.
+- 2026-12-17: conversation forecast / talking to strangers on commutes (Epley & Schroeder 2014; topic 29). Scheduled for 1:00 PM ET.
