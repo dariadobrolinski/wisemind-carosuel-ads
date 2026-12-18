@@ -1,0 +1,45 @@
+{
+  "theme": "peach",
+  "flip": true,
+  "title": "One 15-minute walk, two mindsets: what a small awe walk study found",
+  "description": "What if the same walk could feel different? 🌿\n\nIn a small 2020 study, 52 adults aged 60 to 90 were analyzed after eight weeks of weekly 15-minute walks. One group was asked to look for vastness and wonder. Those walks brought more awe and joy than the other group's, with bigger smiles in their selfies. There were no group differences in anxiety, depression or life satisfaction scores, and it's one small study.\n\nWhen did something last make you feel small in a good way? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #emotions #DBTskills #selfcare #WiseMind",
+  "slides": [
+    {
+      "type": "hook",
+      "head_size": 104,
+      "headline": "A 15-minute walk. One *mindset.* *Bigger* smiles.",
+      "sub": "One small study of older adults."
+    },
+    {
+      "type": "stat",
+      "number": "52",
+      "label": "adults aged 60 to 90 *analyzed* in an eight-week walk study",
+      "detail": "Everyone took a weekly 15-minute walk outside. One group was asked to look for vastness, novelty and wonder. The other group was given no extra instructions.",
+      "note": "One small trial, not a test of any app."
+    },
+    {
+      "type": "points",
+      "heading": "The *awe* group",
+      "items": [
+        {
+          "head": "On the walks",
+          "body": "More awe and joy than the other group."
+        },
+        {
+          "head": "In their selfies",
+          "body": "Bigger smiles than the other group, and they took up less of the frame."
+        },
+        {
+          "head": "What didn't change",
+          "body": "No group differences in anxiety, depression or life satisfaction scores."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Find your *Wise Mind*",
+      "text": "Short, guided DBT lessons you can do in minutes a day.",
+      "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+    }
+  ]
+}
