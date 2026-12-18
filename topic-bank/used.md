@@ -29,3 +29,4 @@
 - 2026-12-15: radical acceptance is not approval (topic 22; Linehan DBT handouts; myth-bust). Scheduled for 7:00 PM ET.
 - 2026-12-17: conversation forecast / talking to strangers on commutes (Epley & Schroeder 2014; topic 29). Scheduled for 1:00 PM ET.
 - 2026-12-17: expressive writing / what 146 studies found (Pennebaker et al. 1988; Frattaroli 2006; topic 27). Scheduled for 7:00 PM ET.
+- 2026-12-18: uncertainty and anxiety (Grupe & Nitschke 2013; Einstein 2014; topic 36). Scheduled for 1:00 PM ET.

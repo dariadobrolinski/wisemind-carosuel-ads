@@ -1,0 +1,41 @@
+{
+  "theme": "lilac",
+  "flip": false,
+  "title": "It's not the worst case that wears you out. It's the not knowing",
+  "description": "Ever notice not knowing can feel heavier than a clear answer? 🌿\n\nA 2013 review describes anxiety as an anticipatory response to uncertainty about a possible future threat. The same review names the struggle to accept that something bad could happen, however unlikely, intolerance of uncertainty. It's a pattern researchers describe, not a diagnosis.\n\nWhat's one \"maybe\" that's been taking up space in your head? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #anxiety #DBT #DBTskills #WiseMind",
+  "slides": [
+    {
+      "type": "hook",
+      "head_size": 108,
+      "headline": "It's not the worst case that wears you out. It's *not* *knowing.*",
+      "sub": "Researchers have studied why."
+    },
+    {
+      "type": "points",
+      "heading": "What one 2013 review *describes*",
+      "items": [
+        {
+          "head": "Anxiety",
+          "body": "An anticipatory response to uncertainty about a possible future threat."
+        },
+        {
+          "head": "Intolerance of uncertainty",
+          "body": "Struggling to accept that something bad could happen, however unlikely it is."
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "number": ".63",
+      "label": "correlation with worry for *uncertainty* *paralysis*",
+      "detail": "From a 2014 review of other studies: .63 for uncertainty paralysis and worry, .46 for wanting predictability and worry.",
+      "note": "Links, not proof of cause. Reviews of research, not tests of any app."
+    },
+    {
+      "type": "cta",
+      "heading": "Find your *Wise Mind*",
+      "text": "Short, guided DBT lessons you can do in minutes a day.",
+      "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+    }
+  ]
+}
