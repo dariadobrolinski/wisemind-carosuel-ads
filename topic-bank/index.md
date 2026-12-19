@@ -51,7 +51,7 @@ Updated 2026-12-03: topics 09-26 added with full study details (sample sizes, nu
 | 35-biosocial-theory | Why some feelings hit harder: DBT's biosocial theory | DBT concepts | Theory with partial support; never blame families | Medium-low |
 | 36-uncertainty-and-anxiety | Why not knowing feels so hard: uncertainty and anxiety | Anxiety / How it works | Medium (reviews, correlational) | Medium |
 
-Order hints (performance review, 2026-12-18): none. No pillar is supported as better or worse with 24 mature posts (ranges overlap, other pillars under 3 posts); keep alternating pillars as in the rules above. Weak, low-confidence lean only (STYLE_NOTES section 12): saveable cheat-sheet, 'try this wording' and relatable everyday-reframe formats have produced the most saves. Do not rest any pillar. Re-check as posts mature.
+Order hints (performance review, 2026-12-19; topic 31 awe walks failed to publish on 12-18 and has not aired, so it may be re-posted): none. No pillar is supported as better or worse with 24 mature posts (ranges overlap, other pillars under 3 posts); keep alternating pillars as in the rules above. Weak, low-confidence lean only (STYLE_NOTES section 12): saveable cheat-sheet, 'try this wording' and relatable everyday-reframe formats have produced the most saves. Do not rest any pillar. Re-check as posts mature.
 
 Daria can strike any topic by deleting its file or telling me.
 
