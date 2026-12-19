@@ -31,3 +31,4 @@
 - 2026-12-17: expressive writing / what 146 studies found (Pennebaker et al. 1988; Frattaroli 2006; topic 27). Scheduled for 7:00 PM ET.
 - 2026-12-18: uncertainty and anxiety (Grupe & Nitschke 2013; Einstein 2014; topic 36). Scheduled for 1:00 PM ET.
 - 2026-12-18: awe walks (Sturm et al. 2020; topic 31). Scheduled for 7:00 PM ET.
+- 2026-12-19: biosocial theory / why some feelings hit harder (Crowell, Beauchaine & Linehan 2009; topic 35). Scheduled for 1:00 PM ET.

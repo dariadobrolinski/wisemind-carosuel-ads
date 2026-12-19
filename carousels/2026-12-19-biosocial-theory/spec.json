@@ -1,0 +1,48 @@
+{
+  "theme": "dusk",
+  "flip": false,
+  "title": "Some people feel things louder. DBT has a theory about why",
+  "description": "Ever feel like your emotions run bigger than other people's? 🌿\n\nDBT was built on an idea called the biosocial theory, from Marsha Linehan: strong emotional reactions can come from two things interacting over time, an emotionally sensitive temperament and an environment that dismisses feelings. It's about fit, not fault, and it's still a theory. Researchers say it needs more testing.\n\nDo you feel things quickly, slowly, or somewhere in between? Tell me in the comments.\n\nWiseMind helps you learn DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #emotionregulation #DBTskills #WiseMind",
+  "slides": [
+    {
+      "type": "hook",
+      "head_size": 108,
+      "headline": "Some people feel things *louder.* DBT has a theory about *why.*",
+      "sub": "A DBT idea, not a verdict on anyone."
+    },
+    {
+      "type": "points",
+      "heading": "Linehan's idea: *two* *things,* over time",
+      "items": [
+        {
+          "head": "Emotional sensitivity",
+          "body": "Feeling things quickly and strongly, and taking longer to settle back down."
+        },
+        {
+          "head": "A dismissing setting",
+          "body": "Where feelings are treated as unwarranted or brushed aside."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "heading": "*Fit,* not *fault*",
+      "items": [
+        {
+          "head": "Fit",
+          "body": "In the theory, a sensitive child may do well in a well-matched, supportive environment."
+        },
+        {
+          "head": "Still a theory",
+          "body": "A 2009 review said few attempts had tested it in at-risk young people. It can't explain any one person."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "heading": "Find your *Wise Mind*",
+      "text": "Short, guided DBT lessons you can do in minutes a day.",
+      "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+    }
+  ]
+}
