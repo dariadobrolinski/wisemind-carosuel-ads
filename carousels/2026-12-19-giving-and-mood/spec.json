@@ -1,0 +1,45 @@
+{
+ "title": "Does giving really feel better than getting? What the studies actually found",
+ "description": "Is it really better to give than to receive? 🌿 A famous 2008 experiment found that people told to spend a small amount on someone else reported being a bit happier that evening. A 2022 repeat with 133 students did not find it on the original measure, so the question is still open.\n\nWhat's a small thing you did for someone that stuck with you? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #psychologyfacts #relationships #WiseMind",
+ "theme": "peach",
+ "flip": true,
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 108,
+   "headline": "Does giving really feel *better* than getting?",
+   "sub": "Scientists checked. It's complicated."
+  },
+  {
+   "type": "stat",
+   "number": "46",
+   "label": "people. $5 or *$20.*",
+   "detail": "In a 2008 experiment, each person got money to spend by 5 p.m. on themselves or on someone else. Those who spent on others reported being a bit happier that evening. Whether it was $5 or $20 made no significant difference.",
+   "note": "One small experiment, self-reported happiness."
+  },
+  {
+   "type": "points",
+   "heading": "The *fuller* picture",
+   "items": [
+    {
+     "head": "2022 repeat",
+     "body": "133 students. No difference on the original happiness measure. One exploratory question did show a gap."
+    },
+    {
+     "head": "136 countries",
+     "body": "Donating to charity and well-being leaned positive in 120, but only about 6 in 10 of those were statistically clear. An association, not a cause or a rule."
+    },
+    {
+     "head": "Honest size",
+     "body": "Small effects, all self-reported. Still an open question."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
