@@ -1,0 +1,46 @@
+{
+ "title": "Fighting your feelings might be the harder way, according to 3 studies",
+ "description": "Accepting a feeling and accepting a situation are not the same thing 🌿 In three studies (1,003 students, 156 women giving a stressful speech, and 222 adults keeping daily diaries), people who tended to accept their emotions without judging them reported less negative emotion under stress and better psychological health later. It's an association, not proof of cause, and it was about feelings, not about putting up with a harmful situation.\n\nWhich feeling do you spend the most energy trying to push away? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #emotionregulation #mindfulness #WiseMind",
+ "theme": "lilac",
+ "flip": true,
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 112,
+   "headline": "Fighting a feeling might be the *harder* way.",
+   "sub": "Three studies compared people who accept their feelings with people who don't, in different ways."
+  },
+  {
+   "type": "points",
+   "heading": "Feeling vs *situation*",
+   "items": [
+    {
+     "head": "Accepting a feeling",
+     "body": "Letting a thought or emotion be there without judging it or struggling with it. That's how the researchers defined it."
+    },
+    {
+     "head": "Accepting a situation",
+     "body": "Not the same thing. In these studies it showed no link to less negative emotion or better health."
+    },
+    {
+     "head": "Why it matters",
+     "body": "The benefit was tied to your inner experience. This is never about putting up with something harmful."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "number": "222",
+   "num_size": 190,
+   "label": "adults in the third study kept *14* days of diaries",
+   "detail": "After a stressful life event, people who more often accepted their feelings without judging them reported less daily negative emotion, which went with better psychological health six months later.",
+   "note": "The other two: 1,003 students and 156 women giving a speech. A link with modest effects, not proof of cause or a how-to."
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
