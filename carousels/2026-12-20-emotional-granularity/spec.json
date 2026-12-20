@@ -1,0 +1,47 @@
+{
+ "title": "\"Bad\" is a blurry word: why researchers care how specific your feeling words are",
+ "description": "\"Bad\" and \"disappointed\" are different experiences, to researchers at least. 🌿 Researchers call the skill of labeling a feeling with real specificity emotion differentiation. In a 2-week diary study summarized in a 2015 review, people who did it more reported nearly 30% more ways to reduce negative emotion. It's a link, not proof that it causes anything, and the authors call the training evidence preliminary.\n\nWhat's a feeling word you wish you used more often? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #DBT #emotionregulation #psychologyfacts #WiseMind",
+ "theme": "rose",
+ "flip": false,
+ "slides": [
+  {
+   "type": "hook",
+   "layout": "left",
+   "head_size": 112,
+   "headline": "\"Bad\" is a *blurry* word.",
+   "sub": "Researchers study how specific our feeling words are."
+  },
+  {
+   "type": "points",
+   "heading": "Meet *emotion* differentiation",
+   "items": [
+    {
+     "head": "The skill",
+     "body": "Labeling a feeling with real specificity."
+    },
+    {
+     "head": "The contrast",
+     "body": "\"Bad\" on one side. \"Disappointed,\" \"embarrassed\" or \"restless\" on the other."
+    },
+    {
+     "head": "How it's measured",
+     "body": "Through repeated in-the-moment reports, not one-off self-ratings."
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "number": "Nearly 30%",
+   "num_size": 150,
+   "label": "more *reported* ways to reduce negative emotion",
+   "detail": "In a 2-week diary study summarized in a 2015 review, people who labeled feelings more precisely reported nearly 30% more strategies for reducing negative emotion.",
+   "note": "A link, not a cause. The authors call the training evidence \"preliminary.\""
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
