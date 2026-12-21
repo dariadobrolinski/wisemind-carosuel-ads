@@ -1,0 +1,47 @@
+{
+ "theme": "sunrise",
+ "flip": false,
+ "title": "Is gratitude journaling overrated? What the studies actually found",
+ "description": "Gratitude sometimes gets talked about like it solves everything 🌿 The research is more modest. In a 2003 study of 192 students, weekly gratitude lists went with higher life ratings and fewer self-reported physical symptoms than lists of hassles or neutral events, but mood showed no clear difference. A 2016 review pooling different kinds of gratitude activities found only small well-being effects compared with other activities. And if feeling grateful is hard some days, that's okay.\n\nWhat small thing are you quietly grateful for today? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #gratitude #journaling #psychologyfacts #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 112,
+   "y_shift": -42,
+   "headline": "Gratitude is *nice.* It isn't a *miracle.*",
+   "sub": "What the research actually found about practicing gratitude."
+  },
+  {
+   "type": "stat",
+   "number": "192",
+   "label": "students in one part of a *2003* paper",
+   "detail": "For 9 weeks, each wrote weekly lists about one thing: gratitude, hassles or neutral events. The gratitude group rated life higher and reported fewer physical symptoms than the other two.",
+   "note": "Mood showed no clear difference. Students, self-reports, short-term."
+  },
+  {
+   "type": "points",
+   "heading": "Then *gratitude* *activities* were pooled",
+   "items": [
+    {
+     "head": "Versus only surveys",
+     "body": "A 2016 review found a modest lift in well-being over just filling out surveys."
+    },
+    {
+     "head": "Versus other activities",
+     "body": "A small edge overall. Against ones also meant to affect feelings: about as good, not better."
+    },
+    {
+     "head": "Anxiety",
+     "body": "No clear difference in anxiety compared with other activities."
+    }
+   ],
+   "note": "A modest tool, not a fix-all."
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}

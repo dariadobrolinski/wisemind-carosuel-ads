@@ -387,12 +387,16 @@ def slide_points(s, ctx, i, n):
     items = s["items"]
     hs = [68 + block_height(d, it["body"], f_body, max_w, 62) for it in items]
     gap = 70
-    total = head_h + 80 + sum(hs) + gap * (len(items) - 1)
+    f_note = lexend(500, 40)
+    note_h = block_height(d, s["note"], f_note, max_w, 56) if s.get("note") else 0  # optional closing line
+    total = head_h + 80 + sum(hs) + gap * (len(items) - 1) + (gap + note_h if note_h else 0)
     y = (H - total) // 2
     y = rich_block(d, 80, y, s["heading"], f_head, CHARCOAL, BERRY, W - 160, 102) + 80
     for k, it in enumerate(items):
         y = text_block(d, MARGIN, y, it["head"], f_lead, colors[k % 3], max_w, 68, "center")
         y = text_block(d, MARGIN, y, it["body"], f_body, CHARCOAL, max_w, 62, "center") + gap
+    if note_h:
+        text_block(d, MARGIN, y, s["note"], f_note, BERRY, max_w, 56, "center")
     return img
 
 
