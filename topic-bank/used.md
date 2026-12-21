@@ -36,3 +36,4 @@
 - 2026-12-20: emotional granularity / emotion differentiation (Kashdan, Barrett & McKnight 2015; topic 33). Scheduled for 1:00 PM ET.
 - 2026-12-20: accepting feelings vs accepting situations (Ford, Lam, John & Mauss 2018; topic 28). Scheduled for 7:00 PM ET.
 - 2026-12-21: gratitude journaling, modest not magic (Emmons & McCullough 2003; Davis et al. 2016; topic 32). Scheduled for 1:00 PM ET.
+- 2026-12-21: rumination vs distraction / replaying vs working it out (Nolen-Hoeksema & Morrow 1993; Nolen-Hoeksema, Wisco & Lyubomirsky 2008; topic 34). Scheduled for 7:00 PM ET.

@@ -1,0 +1,42 @@
+{
+ "theme": "dusk",
+ "flip": true,
+ "title": "Replaying it on a loop? What a classic experiment found about dwelling",
+ "description": "Ever notice how replaying something over and over can feel a lot like working it out? 🌿 In a classic 1993 lab experiment, people in a low mood spent 8 minutes either focusing on their feelings and what caused them, or picturing neutral things. Those who dwelled felt lower afterward, those who pictured neutral things felt less low, and people who weren't in a low mood weren't affected either way. It was a short lab study, so real life is more complicated.\n\nDo you ever catch yourself replaying something on a loop? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #rumination #psychologyfacts #DBT #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 112,
+   "headline": "Replaying it isn't the same as *working* *it* *out.*",
+   "sub": "What a classic experiment found about dwelling."
+  },
+  {
+   "type": "stat",
+   "number": "8 min",
+   "label": "of *dwelling* or of something neutral",
+   "detail": "People in a low mood were randomly asked to either focus on their feelings and what caused them, or to picture neutral things, like the layout of a post office. The dwellers felt lower afterward. The neutral group felt less low.",
+   "note": "A 1993 lab study. Low-mood participants, not a clinical sample. Short-term mood only."
+  },
+  {
+   "type": "points",
+   "heading": "What the *research* found",
+   "items": [
+    {
+     "head": "Not for everyone",
+     "body": "People who weren't in a low mood weren't affected by either task."
+    },
+    {
+     "head": "Beyond the lab",
+     "body": "A 2008 review: in self-reports, everyday distraction hasn't shown clear links to fewer low-mood symptoms."
+    }
+   ],
+   "note": "Thinking about feelings isn't bad. This is one short lab finding."
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
