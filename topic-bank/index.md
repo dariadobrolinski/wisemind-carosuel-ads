@@ -50,6 +50,7 @@ Updated 2026-12-03: topics 09-26 added with full study details (sample sizes, nu
 | 34-rumination-vs-distraction | Stuck replaying it? Rumination vs distraction research | Emotions / Science | Moderate (short lab experiments; secondary summaries for some claims) | Medium-high (Distress Tolerance distraction; research angle only) |
 | 35-biosocial-theory | Why some feelings hit harder: DBT's biosocial theory | DBT concepts | Theory with partial support; never blame families | Medium-low |
 | 36-uncertainty-and-anxiety | Why not knowing feels so hard: uncertainty and anxiety | Anxiety / How it works | Medium (reviews, correlational) | Medium |
+| 37-compliments-land-better | Compliment givers underestimate how good a kind word feels to the person getting it | Relationships / Social worry | Moderate (five studies per abstract; sample sizes not verified) | Low |
 
 Order hints (performance review, 2026-12-20; topics 31 awe walks, 35 biosocial theory and 30 giving-and-mood never aired because TikTok rejected the posts, so they may be re-posted): none. No pillar is supported as better or worse with 26 mature posts (ranges overlap, other pillars under 3 posts); keep alternating pillars as in the rules above. Weak, low-confidence lean only (STYLE_NOTES section 12): saveable cheat-sheet, 'try this wording' and relatable everyday-reframe formats have produced the most saves. Do not rest any pillar. Re-check as posts mature.
 

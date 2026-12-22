@@ -1,0 +1,58 @@
+{
+ "theme": "lilac",
+ "flip": false,
+ "title": "What research suggests about why we hold back kind words, and how they land",
+ "description": "Ever think of something kind to say and then keep it to yourself? 🌿 In a series of studies on compliments (Boothby & Bohns, Personality and Social Psychology Bulletin), people who gave them guessed the other person would feel less pleased and more bothered than they actually did, and were still off in hindsight. Forecasters who weren't giving the compliment guessed accurately, which the authors link to the giver's own nerves. Givers also reported feeling better afterward. This was about respectful comments, and it may vary by culture and relationship.\n\nWhat's a kind thing someone said to you that you still remember? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #psychologyfacts #relationships #kindness #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 96,
+   "headline": "A kind thing you didn't say may have *landed* better *than you'd expect.*",
+   "sub": "Compliments, in a series of studies."
+  },
+  {
+   "type": "points",
+   "heading": "Givers *misread* how it would *land*",
+   "items": [
+    {
+     "head": "Expected less pleased",
+     "body": "They underestimated how good the compliment would feel."
+    },
+    {
+     "head": "Expected more bothered",
+     "body": "They overestimated how uncomfortable the person would be."
+    },
+    {
+     "head": "Even in hindsight",
+     "body": "Still off when looking back on it."
+    }
+   ],
+   "note": "Boothby & Bohns studies, based on people's own ratings."
+  },
+  {
+   "type": "points",
+   "heading": "Why they *misjudged*",
+   "items": [
+    {
+     "head": "Givers' own worry",
+     "body": "The authors found their worry about seeming competent drove the gap."
+    },
+    {
+     "head": "Onlookers predicted well",
+     "body": "People who weren't giving the compliment guessed accurately."
+    },
+    {
+     "head": "Said they felt better",
+     "body": "Nervous beforehand, givers reported feeling better afterward."
+    }
+   ],
+   "note": "About respectful comments. May differ by culture and relationship."
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
