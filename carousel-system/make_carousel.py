@@ -117,7 +117,81 @@ THEMES = {
 _CTX = {"theme": "classic", "flip": False}
 
 
+# ---------- shaped backgrounds (added 2026-12-25: linear gradients + soft rings, discs and bands) ----------
+# stops: colours along a diagonal gradient (angle in degrees). shapes: ("disc"|"ring"|"band", ...).
+# disc: (cx, cy, r, colour, opacity)  ring: (cx, cy, r, thickness, colour, opacity)  band: (angle, offset, width, colour, opacity)
+# All positions are fractions of W/H (radius/width/thickness are fractions of H).
+SHAPED = {
+    "citrus": {"angle": 62, "stops": ["#F6E3B0", "#F7B79A", "#E6B0C8"],
+               "shapes": [("ring", 0.88, 0.14, 0.30, 0.035, "#FFF3DE", 0.85), ("disc", 0.08, 0.92, 0.26, "#D9C8F0", 0.75),
+                          ("ring", 0.10, 0.60, 0.16, 0.025, "#FFF3DE", 0.6)]},
+    "twilight": {"angle": 115, "stops": ["#D9C8F0", "#E9B8D0", "#F7C9A2"],
+                 "shapes": [("disc", 0.85, 0.20, 0.30, "#F3C3D3", 0.7), ("band", 28, 0.55, 0.10, "#FFF3DE", 0.45),
+                            ("ring", 0.15, 0.85, 0.28, 0.03, "#FFF3DE", 0.7)]},
+    "orchard": {"angle": 20, "stops": ["#F7C9A2", "#F4A58A", "#CDA9C9"],
+                "shapes": [("disc", 0.15, 0.15, 0.24, "#F6E3B0", 0.85), ("band", -35, 0.70, 0.12, "#FFF3DE", 0.4),
+                           ("ring", 0.90, 0.78, 0.22, 0.03, "#FFF3DE", 0.7)]},
+}
+
+
+def bg_shaped(variant, seed=7, flip=None):
+    flip = _CTX["flip"] if flip is None else flip
+    cfg = SHAPED[variant]
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    ang = np.deg2rad(cfg["angle"])
+    t = (xx / W * np.cos(ang) + yy / H * np.sin(ang))
+    t = (t - t.min()) / (t.max() - t.min())
+    if flip:
+        t = 1 - t
+    stops = [np.array(rgb(c), np.float32) for c in cfg["stops"]]
+    seg = t * (len(stops) - 1)
+    k = np.clip(np.floor(seg).astype(int), 0, len(stops) - 2)
+    f = (seg - k)[..., None]
+    arr = np.zeros((H, W, 3), np.float32)
+    for j in range(len(stops) - 1):
+        m = (k == j)[..., None]
+        arr = np.where(m, stops[j] * (1 - f) + stops[j + 1] * f, arr)
+    # a soft cream bloom keeps the middle calm so charcoal text stays legible
+    d = np.sqrt((xx - W / 2) ** 2 + (yy - H / 2) ** 2) / (0.75 * H)
+    a = (0.22 * np.clip(1 - d, 0, 1) ** 1.5)[..., None]
+    arr = arr * (1 - a) + np.array(rgb(CREAM_GRAIN), np.float32) * a
+    for sh in cfg["shapes"]:
+        kind = sh[0]
+        if kind == "disc":
+            cx, cy, r, col, op = sh[1:]
+            cx = (1 - cx) if flip else cx
+            m = np.clip((r * H - np.sqrt((xx - cx * W) ** 2 + (yy - cy * H) ** 2)) / 6.0, 0, 1)
+        elif kind == "ring":
+            cx, cy, r, th, col, op = sh[1:]
+            cx = (1 - cx) if flip else cx
+            dist = np.abs(np.sqrt((xx - cx * W) ** 2 + (yy - cy * H) ** 2) - r * H)
+            m = np.clip((th * H / 2 - dist) / 4.0, 0, 1)
+        else:  # band
+            a_, off, wd, col, op = sh[1:]
+            a_ = -a_ if flip else a_
+            rad = np.deg2rad(a_)
+            dist = np.abs((xx - W / 2) * np.sin(rad) - (yy - H / 2) * np.cos(rad) - (off - 0.5) * H)
+            m = np.clip((wd * H / 2 - dist) / 6.0, 0, 1)
+        al = (m * op)[..., None]
+        arr = arr * (1 - al) + np.array(rgb(col), np.float32) * al
+    arr /= 255.0
+    rng = np.random.default_rng(seed)
+    noise = np.clip(rng.normal(0.5, 0.2, (H, W)), 0, 1)[..., None]
+    overlay = np.where(arr < 0.5, 2 * arr * noise, 1 - 2 * (1 - arr) * (1 - noise))
+    arr = arr * (1 - 0.22) + overlay * 0.22
+    return Image.fromarray((np.clip(arr, 0, 1) * 255).astype(np.uint8), "RGB")
+
+
+THEMES.update({
+    "citrus":   {"hook": "citrus",   "split": "citrus",   "points": "orchard",  "stat": "citrus",   "venn": "citrus",   "cta": "citrus"},
+    "twilight": {"hook": "twilight", "split": "twilight", "points": "twilight", "stat": "twilight", "venn": "twilight", "cta": "twilight"},
+    "orchard":  {"hook": "orchard",  "split": "orchard",  "points": "citrus",   "stat": "orchard",  "venn": "orchard",  "cta": "orchard"},
+})
+
+
 def bg_warm(variant="dawn", seed=7, flip=None):
+    if variant in SHAPED:
+        return bg_shaped(variant, seed, flip)
     flip = _CTX["flip"] if flip is None else flip
     blobs = [((1 - cx if flip else cx) * W, cy * H, r * H, col, op) for cx, cy, r, col, op in WARM[variant]]
     return _blooms(CREAM_GRAIN, blobs, seed=seed, grain=0.24)

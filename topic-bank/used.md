@@ -38,3 +38,4 @@
 - 2026-12-21: gratitude journaling, modest not magic (Emmons & McCullough 2003; Davis et al. 2016; topic 32). Scheduled for 1:00 PM ET.
 - 2026-12-21: rumination vs distraction / replaying vs working it out (Nolen-Hoeksema & Morrow 1993; Nolen-Hoeksema, Wisco & Lyubomirsky 2008; topic 34). Scheduled for 7:00 PM ET.
 - 2026-12-22: compliments land better than givers expect (Boothby & Bohns, PSPB; topic 37, researched live on 12-22 after the bank ran out). Scheduled for 1:00 PM ET slot (late).
+- 2026-12-25: focusing illusion / does California make people happier (Schkade & Kahneman 1998; not from topic bank, researched live at Daria's request). Scheduled for 1:00 PM ET.

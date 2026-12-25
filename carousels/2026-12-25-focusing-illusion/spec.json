@@ -1,0 +1,59 @@
+{
+ "theme": "citrus",
+ "flip": false,
+ "title": "Is life more satisfying in sunny Southern California? What a study of 1,993 students found",
+ "description": "Ever think your life would feel lighter somewhere sunnier? 🌿 In a 1998 study (Schkade & Kahneman) of 1,993 undergraduates at Michigan, Ohio State, UCLA and UC Irvine, students in the Midwest and Southern California reported no difference in overall life satisfaction. But students asked to rate a similar other expected Californians to be more satisfied. The authors call this a focusing illusion: when attention is on one part of life, like climate, it can get more weight in a judgment about the whole. It was one study of students, based on self-report.\n\nWhere do you imagine life would feel easier? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #psychologyfacts #happiness #focusingillusion #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "layout": "left",
+   "head_size": 84,
+   "headline": "Students expected Californians to be *more* *satisfied.* Their own ratings showed *no* *difference.*",
+   "sub": "Midwest vs Southern California students, one 1998 study."
+  },
+  {
+   "type": "points",
+   "heading": "What the study *found*",
+   "items": [
+    {
+     "head": "1,993 students",
+     "body": "From four US universities, in the Midwest and Southern California."
+    },
+    {
+     "head": "Same satisfaction",
+     "body": "Self-reported life satisfaction showed no difference between the two regions."
+    },
+    {
+     "head": "A different guess",
+     "body": "Students rating a similar other expected Californians to be more satisfied."
+    }
+   ],
+   "note": "Schkade & Kahneman, 1998. Self-reported."
+  },
+  {
+   "type": "points",
+   "heading": "The *focusing* illusion",
+   "items": [
+    {
+     "head": "Attention on one thing",
+     "body": "When attention is on one part of life, like climate, it can get extra weight in a judgment about the whole."
+    },
+    {
+     "head": "Less in real life",
+     "body": "Climate was rated more important for someone in another region (3.28) than for oneself (3.06)."
+    },
+    {
+     "head": "The authors' line",
+     "body": "\"Nothing that you focus on will make as much difference as you think.\""
+    }
+   ],
+   "note": "Students only, self-reported.\nOne study, not a rule for everyone."
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
