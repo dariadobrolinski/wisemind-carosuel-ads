@@ -58,3 +58,4 @@ Daria can strike any topic by deleting its file or telling me.
 
 ## Adding topics
 Research with real searches, read the source, record sample size, numbers, limits and confidence, then add the file and a row here.
+| 38-worry-predictions-come-true | Worries are predictions: 29 students checked, 91.4% did not come true | Anxiety / Science | Small (29 students, self-judged) | Low |
