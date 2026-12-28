@@ -1,0 +1,54 @@
+{
+ "theme": "dusk",
+ "flip": false,
+ "title": "Thank you or sorry to bother you? What 671 students felt closer to",
+ "description": "Someone does you a favor. Do you say \"thank you\" or \"sorry to bother you\"? 🌿 In an online experiment (Imai, 2023), 671 university students in Japan imagined a friend replying after they gave feedback on an essay. Students who got a thank-you reply felt a bit closer to the friend than with a plain reply. A sorry-only reply was not clearly different from the plain one. It was an imagined scene with a small effect, so it can't tell you what works in your own friendships.\n\nWhich are you more likely to say when someone helps you? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #relationships #communication #gratitude #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "layout": "left",
+   "head_size": 104,
+   "headline": "Someone helps you. Say *thanks,* or say *sorry?*",
+   "sub": "One study checked which felt closer."
+  },
+  {
+   "type": "split",
+   "top": {
+    "name": "Saying thanks",
+    "tag": "FELT CLOSER",
+    "desc": "In an imagined scene, the helper felt closer to the friend who said thanks: 3.47 out of 7 vs 2.85 for a plain reply.",
+    "quote": "“Thank you so much!”"
+   },
+   "bottom": {
+    "name": "Saying sorry",
+    "tag": "NOT CLEARLY DIFFERENT",
+    "desc": "Sorry alone averaged 3.21, not clearly different from a plain reply.",
+    "quote": "“I’m sorry to bother you when you are busy!”"
+   }
+  },
+  {
+   "type": "points",
+   "heading": "What the study *was*",
+   "items": [
+    {
+     "head": "671 students",
+     "body": "In Japan, each imagining a friend's reply after they gave essay feedback."
+    },
+    {
+     "head": "A small effect",
+     "body": "Statistically clear, but small. The replies shown are translated from Japanese."
+    },
+    {
+     "head": "Real limits",
+     "body": "An imagined scene, so it can't say what works in your friendships. It says nothing about apologies you truly owe."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
