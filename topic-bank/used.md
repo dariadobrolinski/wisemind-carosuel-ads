@@ -41,3 +41,4 @@
 - 2026-12-25: focusing illusion / does California make people happier (Schkade & Kahneman 1998; not from topic bank, researched live at Daria's request). Scheduled for 1:00 PM ET.
 - 2026-12-28: worry predictions / 91.4% of worries did not come true (LaFreniere & Newman, Behavior Therapy 2020; topic 38, researched live). Scheduled for 1:00 PM ET.
 - 2026-12-28: thanking vs apologizing / which reply felt closer (Imai, PsyCh Journal 2023; topic 39, researched live). Scheduled for 7:00 PM ET.
+- 2026-12-29: repeating "I am a lovable person" / positive self-statements by self-esteem level (Wood, Perunovic & Lee, Psychological Science 2009; topic 40, researched live). Scheduled for 1:00 PM ET.

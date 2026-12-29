@@ -1,0 +1,53 @@
+{
+ "theme": "peach",
+ "flip": true,
+ "title": "Does repeating “I am a lovable person” help? A 2009 study found mixed results",
+ "description": "We're told to repeat kind sentences to ourselves. But does it help everyone? 🌿 In a 2009 paper (Wood, Perunovic & Lee), people repeated “I am a lovable person.” People with higher self-esteem scores felt better, but only to a limited degree. People with lower self-esteem scores felt worse than other lower-scoring people who didn't repeat it. These are group averages from one paper with students and one sentence, so it doesn't say all positive thinking backfires, or what will happen for any one person.\n\nHave you ever tried an affirmation that just didn't land? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #selfesteem #positivethinking #psychology #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 84,
+   "headline": "Repeating “I am a lovable person” left some people feeling *worse* than similar people who didn't.",
+   "sub": "One study looked at who it helps."
+  },
+  {
+   "type": "split",
+   "top": {
+    "name": "Higher self-esteem",
+    "tag": "HIGHER SCORES: FELT A LITTLE BETTER",
+    "desc": "After repeating the sentence, they felt better than others who didn't, but only “to a limited degree.”",
+    "quote": "“I am a lovable person.”"
+   },
+   "bottom": {
+    "name": "Lower self-esteem",
+    "tag": "LOWER SCORES: FELT WORSE",
+    "desc": "Same sentence, but they felt worse than other lower-scoring people who did not repeat it.",
+    "quote": "“I am a lovable person.”"
+   }
+  },
+  {
+   "type": "points",
+   "heading": "What the study *was*",
+   "items": [
+    {
+     "head": "Two experiments",
+     "body": "In one, 68 students wrote for four minutes while half repeated the sentence every 15 seconds."
+    },
+    {
+     "head": "A second angle",
+     "body": "In another, 116 students thought about the sentence. Dwelling only on how it was true felt worse for the lower group than a balanced view."
+    },
+    {
+     "head": "Real limits",
+     "body": "One 2009 paper, one sentence, students, group averages. It doesn't show all positive thinking backfires."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
