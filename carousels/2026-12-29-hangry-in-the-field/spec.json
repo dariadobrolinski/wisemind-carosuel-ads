@@ -1,0 +1,45 @@
+{
+ "theme": "lilac",
+ "flip": false,
+ "title": "Hungry and irritable? A 21-day study of 64 adults tracked the link",
+ "description": "Ever wondered if hunger was part of why you snapped at someone? 🌿 In a 2022 study (Swami et al., PLOS ONE), 64 adults rated their hunger and mood five times a day for 21 days. When people were hungrier, they reported more irritability and anger and less pleasure. It was a small group recruited through the authors' networks, and it shows a link in self-reports, not that hunger causes anger.\n\nWhat's your most \"oh, that was hunger\" moment? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #emotions #psychology #selfawareness #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 100,
+   "headline": "Is that bad mood partly *hunger?*",
+   "sub": "A 21-day study tracked both."
+  },
+  {
+   "type": "stat",
+   "number": "64",
+   "label": "adults rated their *hunger* and mood five times a day for 21 days",
+   "detail": "Short surveys during everyday life.",
+   "note": "One small study: mostly women, average age about 30, mostly from Austria and Germany."
+  },
+  {
+   "type": "points",
+   "heading": "What they *found*",
+   "items": [
+    {
+     "head": "Hungrier moments",
+     "body": "Came with more irritability and anger, and less pleasure, even after adjusting for age, sex and trait anger."
+    },
+    {
+     "head": "Arousal",
+     "body": "How activated people felt was not significantly linked to hunger."
+    },
+    {
+     "head": "A pattern to notice",
+     "body": "Body and mood may go together. A small study, a link not a cause."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
