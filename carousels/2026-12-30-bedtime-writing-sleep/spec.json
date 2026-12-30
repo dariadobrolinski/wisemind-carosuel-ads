@@ -1,0 +1,46 @@
+{
+ "theme": "rose",
+ "flip": true,
+ "title": "Could 5 minutes of writing help you fall asleep faster? A sleep-lab study",
+ "description": "What shows up in your head when you finally lie down? \ud83c\udf3f In a 2018 sleep-lab study (Scullin et al., Journal of Experimental Psychology: General), 57 healthy young adults wrote for 5 minutes before lights out: one group listed what they needed to do over the next few days, the other listed what they had already done. The to-do group fell asleep significantly faster, about 15 minutes versus about 25 on average, according to a BPS Research Digest summary. It's one study of healthy young adults with no no-writing comparison group, so it can't tell us what would work for everyone.\n\nWhat shows up in your head when you lie down? Tell me in the comments.\n\nWiseMind teaches DBT skills in short daily lessons. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis.\n\n#mentalhealth #sleep #psychology #selfcare #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "layout": "left",
+   "head_size": 104,
+   "headline": "Can *five minutes* of writing help you fall asleep?",
+   "sub": "57 people, one sleep lab."
+  },
+  {
+   "type": "stat",
+   "number": "15 vs 25",
+   "label": "roughly *minutes* to fall asleep, on average",
+   "detail": "In a sleep lab, people who wrote a to-do list before lights out fell asleep significantly faster than people who wrote about what they'd already done.",
+   "note": "One small study; the minute figures are from a BPS summary."
+  },
+  {
+   "type": "points",
+   "heading": "What the *study* did",
+   "items": [
+    {
+     "head": "Randomly assigned groups",
+     "body": "5 minutes of writing: what's coming up, or what's already done."
+    },
+    {
+     "head": "Who was in it",
+     "body": "57 healthy young adults aged 18 to 30, sleep measured overnight."
+    },
+    {
+     "head": "The limits",
+     "body": "No no-writing group, so it's unclear which list made the difference. Not tested in people with insomnia."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
