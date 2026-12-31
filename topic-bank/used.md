@@ -46,3 +46,4 @@
 - 2026-12-30: sharing good news / how the reply matters (Gable, Reis, Impett & Asher, JPSP 2004; topic 42, researched live). Scheduled for 1:00 PM ET.
 - 2026-12-30: bedtime writing / to-do list and falling asleep (Scullin et al., J Exp Psychol Gen 2018; topic 43, researched live). Scheduled for 7:00 PM ET.
 - 2026-12-31: impact bias / we expect hard events to hurt longer than they do (Gilbert et al., JPSP 1998; Wilson & Gilbert 2005; topic 44, researched live). Scheduled for 1:00 PM ET.
+- 2026-12-31: social media limit / 10 min per app per day for 3 weeks (Hunt, Marx, Lipson & Young, J Soc Clin Psychol 2018; topic 45, researched live). Scheduled for 7:00 PM ET.

@@ -1,0 +1,46 @@
+{
+ "title": "What happened when students capped each app at 10 minutes a day for 3 weeks?",
+ "theme": "mist",
+ "flip": false,
+ "description": "What does a small study say about limiting social media? 🌿 In a 2018 University of Pennsylvania study, 143 undergraduates were randomly assigned to limit Facebook, Instagram and Snapchat to 10 minutes each per day, or to use them as usual. After three weeks, the limited group's loneliness and depression scores had dropped significantly. Both groups also reported less anxiety and fear of missing out. (Hunt et al., 2018, Journal of Social and Clinical Psychology.) It's one small study of college students on three apps, so it can't tell us what's right for any one person. Which app changes your mood the most? Tell me in the comments. WiseMind is DBT skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #socialmedia #psychology #selfawareness #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 104,
+   "headline": "Students capped each app at *10 minutes* a day for *3 weeks.*",
+   "sub": "A small randomized study, explained."
+  },
+  {
+   "type": "stat",
+   "number": "10 min",
+   "label": "per app, per *day*",
+   "detail": "For 3 weeks, 143 undergraduates were randomly assigned to limit Facebook, Instagram and Snapchat to 10 minutes each, or to use them as usual.",
+   "note": "One university, three apps. Self-reported scores.",
+   "num_size": 150
+  },
+  {
+   "type": "points",
+   "heading": "What the researchers *reported*",
+   "items": [
+    {
+     "head": "Limited group",
+     "body": "Loneliness and depression scores dropped significantly."
+    },
+    {
+     "head": "Both groups",
+     "body": "Anxiety and fear of missing out scores also fell from baseline."
+    },
+    {
+     "head": "Honest limits",
+     "body": "The study didn't determine the best amount of time, and may not apply to other apps or ages."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT skill lessons.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
