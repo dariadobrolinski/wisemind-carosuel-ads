@@ -1,0 +1,46 @@
+{
+ "title": "We tend to expect hard events to hurt longer than they later do. It's called impact bias",
+ "theme": "dusk",
+ "flip": true,
+ "description": "Ever expected something to be rough, and then it felt a bit easier than you'd pictured? 🌿 One 1998 study compared students imagining a breakup with students who had actually been through one. The imagined group predicted feeling worse. Researchers call this pattern impact bias: we tend to overestimate how intense and how long a feeling will last. It's an average from one study of college students, not a promise about any one person, and it doesn't mean the pain isn't real. What did you expect to be harder than it turned out? Tell me in the comments. WiseMind is DBT skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #emotionregulation #DBTskills #psychology #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 100,
+   "headline": "We often expect a hard event to *hurt* more, and *longer,* than it later does.",
+   "sub": "An average finding from one study, not a prediction for you."
+  },
+  {
+   "type": "stat",
+   "number": "3.9 vs 5.4",
+   "label": "imagined *happiness* vs. reported happiness",
+   "detail": "Students who hadn't had a breakup were asked how happy they'd be 2 months after one, on a 7-point scale: about 3.9. Students who had been through one reported about 5.4.",
+   "note": "One study of 532 college students, comparing different groups. It doesn't mean the pain isn't real.",
+   "num_size": 150
+  },
+  {
+   "type": "points",
+   "heading": "The pattern has a *name*",
+   "items": [
+    {
+     "head": "Impact bias",
+     "body": "Researchers describe it as overestimating how intense and how long a feeling will last."
+    },
+    {
+     "head": "Where it showed up",
+     "body": "One 1998 paper tested six negative events, from breakups to electoral defeat. People overestimated how long reactions would last."
+    },
+    {
+     "head": "What people get right",
+     "body": "We're generally good at guessing if something will feel good or bad. The misses are in intensity and duration."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}

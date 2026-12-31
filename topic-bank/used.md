@@ -45,3 +45,4 @@
 - 2026-12-29: hunger and irritability / hangry in the field (Swami, Hochstoger, Kargl & Stieger, PLOS ONE 2022; topic 41, researched live). Scheduled for 7:00 PM ET.
 - 2026-12-30: sharing good news / how the reply matters (Gable, Reis, Impett & Asher, JPSP 2004; topic 42, researched live). Scheduled for 1:00 PM ET.
 - 2026-12-30: bedtime writing / to-do list and falling asleep (Scullin et al., J Exp Psychol Gen 2018; topic 43, researched live). Scheduled for 7:00 PM ET.
+- 2026-12-31: impact bias / we expect hard events to hurt longer than they do (Gilbert et al., JPSP 1998; Wilson & Gilbert 2005; topic 44, researched live). Scheduled for 1:00 PM ET.
