@@ -1,0 +1,46 @@
+{
+ "title": "Does imagining your week going well give you energy? One small study says maybe not",
+ "theme": "rose",
+ "flip": false,
+ "description": "Does imagining how well something will go give you energy? 🌿 In one small study (Kappes & Oettingen, 2011), 40 students either imagined their coming week going really well or just thought about it. Right after, the students who imagined it going really well rated themselves less excited, enthusiastic and active (2.27 vs 3.00 on a 1 to 5 scale). A week later, they also rated how well their week went somewhat lower, a borderline difference. It was a small study of students with self-reported ratings, and it did not test hope or optimism in general. What do you imagine before a big week? Tell me in the comments. WiseMind is a DBT skill practice app. It's skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #psychology #motivation #mindset #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "head_size": 92,
+   "headline": "Imagining your week going *really* *well* left students *less* *energized*",
+   "sub": "A small study asked students to imagine their coming week."
+  },
+  {
+   "type": "stat",
+   "number": "2.27 vs 3.00",
+   "num_size": 120,
+   "label": "average self-rated energy after imagining the week going *really well* vs just thinking about it",
+   "detail": "40 students wrote about their coming week, either imagining everything going really well or just thinking about it. Then they rated how excited, enthusiastic and active they felt, from 1 to 5.",
+   "note": "Kappes & Oettingen, 2011. A small lab study with self-reported ratings."
+  },
+  {
+   "type": "points",
+   "heading": "A week *later*",
+   "items": [
+    {
+     "head": "How the week went",
+     "body": "Students who imagined everything going really well rated how their week went 5.74 (out of 7), vs 6.57. A borderline difference."
+    },
+    {
+     "head": "Not tested",
+     "body": "The study did not test hope or positive thinking in general."
+    },
+    {
+     "head": "Small",
+     "body": "One week of follow-up with 40 students, and every rating was self-reported."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}

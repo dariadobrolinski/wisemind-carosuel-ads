@@ -48,3 +48,4 @@
 - 2026-12-31: impact bias / we expect hard events to hurt longer than they do (Gilbert et al., JPSP 1998; Wilson & Gilbert 2005; topic 44, researched live). Scheduled for 1:00 PM ET.
 - 2026-12-31: social media limit / 10 min per app per day for 3 weeks (Hunt, Marx, Lipson & Young, J Soc Clin Psychol 2018; topic 45, researched live). Scheduled for 7:00 PM ET.
 - 2027-01-01: does crying help mood / 51.4% felt better mentally after last cry (Bylsma, Vingerhoets & Rottenberg, J Soc Clin Psychol 2008; topic 46, researched live). Scheduled for 1:00 PM ET.
+- 2027-01-01: imagining the week going really well and energy (Kappes & Oettingen, J Exp Soc Psychol 2011; topic 47, researched live). Scheduled for 7:00 PM ET.
