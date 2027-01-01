@@ -1,0 +1,47 @@
+{
+ "title": "Does a good cry actually help? A survey of 4,249 young adults found mixed results",
+ "theme": "peach",
+ "flip": true,
+ "description": "Do you feel lighter after a good cry, or just tired? 🌿 One large survey asked 4,249 young adults in 30 countries about their most recent cry. About half said they felt better mentally afterward, about four in ten felt the same, and about one in ten felt worse. Feeling better seemed to go with the situation around the cry, like comfort from someone close, not just the crying itself. It was a self-report survey of mostly students aged 18 to 28, relying on memory of the last cry, so it can't show that crying caused the change. What usually happens for you after a cry? Tell me in the comments. WiseMind is DBT skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #emotionregulation #DBTskills #psychology #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "layout": "left",
+   "head_size": 104,
+   "headline": "Everyone says a good cry *helps.* Does it?",
+   "sub": "A survey of 4,249 young adults asked about their last cry."
+  },
+  {
+   "type": "stat",
+   "number": "51.4%",
+   "label": "felt *better* mentally after their last cry",
+   "detail": "Young adults in 30 countries rated how they felt after their most recent cry. 38.3% felt the same, and 9.7% felt worse.",
+   "note": "A self-report survey of mostly students aged 18 to 28, based on memory of the last cry. It can't show that crying caused the change.",
+   "num_size": 170
+  },
+  {
+   "type": "points",
+   "heading": "What went with how they *felt* afterward",
+   "items": [
+    {
+     "head": "Comfort from people close",
+     "body": "Comforting words from people close to them went with feeling better."
+    },
+    {
+     "head": "A new understanding",
+     "body": "A better situation, or reaching a new understanding, went with feeling better."
+    },
+    {
+     "head": "Who was there",
+     "body": "Crying alone or with one other person went with more improvement than with two or more."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
