@@ -1,0 +1,47 @@
+{
+ "title": "Can a loved one's hand change how a threat feels? 16 couples in a brain scanner",
+ "theme": "lilac",
+ "flip": true,
+ "description": "Does it change how a hard moment feels when someone you trust is right there? 🌿 In a small lab study, 16 wives lay in a brain scanner while a cue warned a shock was possible (a 20% chance). They held their husband's hand, a male researcher's hand, or no hand. Compared with no hand, threat-related brain activity was lower across widespread regions with the husband's hand, and they rated the wait as less unpleasant. The researcher's hand gave a smaller, more limited drop. Among these couples, higher marital satisfaction went with less activity in a few regions with the husband's hand, but not the researcher's. It was only 16 couples, wives only, all in highly satisfied marriages, so it can't show that hand-holding helps anxiety or tell us what works for anyone else. Who's beside you when a hard moment comes? Tell me in the comments. WiseMind is DBT skill practice, not therapy. In the US, call or text 988 if you're in crisis. #mentalhealth #emotionregulation #DBTskills #relationships #WiseMind",
+ "slides": [
+  {
+   "type": "hook",
+   "bg": "dawn",
+   "head_size": 104,
+   "headline": "Does *who's* beside you change how a threat *feels?*",
+   "sub": "A small brain-scan study asked, with a hand to hold."
+  },
+  {
+   "type": "stat",
+   "number": "16",
+   "label": "wives in a scanner, shown a cue for a *20%* chance of an electric shock",
+   "detail": "Each held their husband's hand, a male researcher's hand, or no hand, in varied order. Researchers compared brain activity and how unpleasant the wait felt.",
+   "note": "One small lab study of 16 wives in highly satisfied marriages. It can't show hand-holding helps anxiety or applies to other relationships.",
+   "num_size": 190
+  },
+  {
+   "type": "points",
+   "heading": "In these 16 wives, the study *found*",
+   "items": [
+    {
+     "head": "Husband's hand",
+     "body": "Lower threat-related activity than with no hand, and a less unpleasant wait."
+    },
+    {
+     "head": "A researcher's hand",
+     "body": "A smaller, more limited drop in threat-related activity."
+    },
+    {
+     "head": "Happier marriages",
+     "body": "Higher marital satisfaction went with less activity in a few regions, with the husband's hand but not the researcher's."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "heading": "Find your *Wise Mind*",
+   "text": "Short, guided DBT lessons you can do in minutes a day.",
+   "footnote": "WiseMind is skill practice, not therapy. In the US, call or text 988 if you're in crisis."
+  }
+ ]
+}
